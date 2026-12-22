@@ -1,0 +1,32 @@
+name: Validate Question Bank
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'banks/**'
+      - 'index.json'
+      - 'scripts/**'
+      - '.github/workflows/validate-bank.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'banks/**'
+      - 'index.json'
+      - 'scripts/**'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validate banks and index.json
+        run: node scripts/validate_bank.mjs

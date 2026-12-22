@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 /**
- * 将一份或多份脚本导出的 <bookId>.json 合并到 banks/<bookId>.json 并同步更新 index.json
+ * 将一份或多份脚本导出的 <bookId>.json 合并到 banks/<bookId>.json，
+ * 自动拦截随机词/脏数据、保护已实证满分条目并同步更新 index.json。
  * 用法：node scripts/merge_bank.mjs <file1.json> [file2.json ...]
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { validateQuestionEntry } from './validate_bank.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -49,14 +51,28 @@ for (const file of files) {
     const mergedQuestions = { ...(existing.questions || {}) };
     let added = 0;
     let updated = 0;
+    let rejected = 0;
+
     for (const [qid, entry] of Object.entries(incoming.questions)) {
-        if (!entry || entry.answer === undefined || entry.answer === null || entry.answer === '') continue;
-        if (mergedQuestions[qid]) updated += 1;
+        const { errors, isDirty } = validateQuestionEntry(qid, entry);
+        if (isDirty) {
+            rejected += 1;
+            console.warn(`  [拦截脏条目] #${qid}: ${errors.join('; ')}`);
+            continue;
+        }
+        const prev = mergedQuestions[qid];
+        // 保护已有实证满分条目，不被未实证条目盲目覆盖
+        if (prev?.verified && !entry.verified) {
+            continue;
+        }
+        if (prev) updated += 1;
         else added += 1;
         mergedQuestions[qid] = {
-            type: entry.type || mergedQuestions[qid]?.type || '',
+            type: entry.type || prev?.type || '',
             answer: entry.answer,
-            ...(entry.hash ? { hash: entry.hash } : (mergedQuestions[qid]?.hash ? { hash: mergedQuestions[qid].hash } : {}))
+            ...(entry.hash ? { hash: entry.hash } : (prev?.hash ? { hash: prev.hash } : {})),
+            ...(entry.verified || prev?.verified ? { verified: true } : {}),
+            ...(entry.sub ? { sub: true } : {})
         };
     }
 
@@ -75,7 +91,7 @@ for (const file of files) {
     };
 
     fs.writeFileSync(targetPath, JSON.stringify(out, null, 2) + '\n', 'utf8');
-    console.log(`[合并完成] banks/${bookId}.json (${out.bookTitle || bookId}): 新增 ${added} 题, 更新 ${updated} 题, 总计 ${out.questionCount} 题`);
+    console.log(`[合并完成] banks/${bookId}.json (${out.bookTitle || bookId}): 新增 ${added} 题, 更新 ${updated} 题, 拦截脏数据 ${rejected} 题, 总计 ${out.questionCount} 题`);
 }
 
 // 重建 index.json

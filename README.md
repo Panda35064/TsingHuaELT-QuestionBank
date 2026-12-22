@@ -12,7 +12,10 @@ index.json                 已收录教材索引（bookId → 书名 / 题数 / 
 banks/
   <bookId>.json            单本教程的答案索引（按 questionId 映射）
 scripts/
-  merge_bank.mjs           合并多份导出 JSON 并自动更新 index.json 的工具脚本
+  merge_bank.mjs           合并多份导出 JSON（自动拦截脏数据）并更新 index.json
+  validate_bank.mjs        静态校验全库格式、随机词污染、隐私红线与索引一致性
+.github/workflows/
+  validate-bank.yml        Push / PR 自动 CI 校验工作流（无需重新编译主脚本）
 ```
 
 ## 如何补充 / 合并新教材题库
