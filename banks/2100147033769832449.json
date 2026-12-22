@@ -1,0 +1,7877 @@
+{
+  "schemaVersion": 1,
+  "bookId": "2100147033769832449",
+  "bookTitle": "新时代高职英语视听说智慧教程1",
+  "questionBankId": 123,
+  "updatedAt": "2026-12-22",
+  "questionCount": 516,
+  "questions": {
+    "60574": {
+      "type": "choice_single",
+      "answer": "MAfYhjYC",
+      "hash": "396a5a4f"
+    },
+    "60575": {
+      "type": "choice_single",
+      "answer": "JaMdprPv",
+      "hash": "fcafae0b"
+    },
+    "60576": {
+      "type": "choice_single",
+      "answer": "dXtof3v8",
+      "hash": "95b6ead5"
+    },
+    "60577": {
+      "type": "choice_single",
+      "answer": "9USsw8lK",
+      "hash": "7f2c03db"
+    },
+    "60578": {
+      "type": "choice_single",
+      "answer": "Y28t3kqt",
+      "hash": "788fb3c4"
+    },
+    "60580": {
+      "type": "choice_single",
+      "answer": "s9PUa5M0",
+      "hash": "111866e2"
+    },
+    "60581": {
+      "type": "choice_single",
+      "answer": "gWexoxDy",
+      "hash": "27e26340"
+    },
+    "60582": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_lkC4WyMh",
+          "answer": "Peruvian"
+        },
+        {
+          "idx": "zty_fb_C8ZPBvF8",
+          "answer": "photographer"
+        },
+        {
+          "idx": "zty_fb_I94rITuf",
+          "answer": "Irish"
+        },
+        {
+          "idx": "zty_fb_41hfP8Kg",
+          "answer": "police officer"
+        },
+        {
+          "idx": "zty_fb_FogC4Pdb",
+          "answer": "French"
+        },
+        {
+          "idx": "zty_fb_ZFnrxAQs",
+          "answer": "politician"
+        },
+        {
+          "idx": "zty_fb_LNKzeXg3",
+          "answer": "Jordanian"
+        },
+        {
+          "idx": "zty_fb_1H4yKZIl",
+          "answer": "pilot"
+        },
+        {
+          "idx": "zty_fb_bFLh21NF",
+          "answer": "Chinese"
+        },
+        {
+          "idx": "zty_fb_gyClt7Vn",
+          "answer": "journalist"
+        },
+        {
+          "idx": "zty_fb_pEe1co2c",
+          "answer": "Japanese"
+        },
+        {
+          "idx": "zty_fb_VKdfgmV1",
+          "answer": "chef"
+        },
+        {
+          "idx": "zty_fb_NNOv0FXq",
+          "answer": "Australian"
+        },
+        {
+          "idx": "zty_fb_nYuvB8y5",
+          "answer": "travel agent"
+        }
+      ],
+      "hash": "46710e53"
+    },
+    "60584": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "TqYWwbSf",
+          "answer": [
+            "y8RqrNdt"
+          ]
+        },
+        {
+          "idx": "NUE95ED3",
+          "answer": [
+            "YmY93eVq"
+          ]
+        },
+        {
+          "idx": "TCaO6xIq",
+          "answer": [
+            "dD7ECd3X"
+          ]
+        },
+        {
+          "idx": "mtBFAzkg",
+          "answer": [
+            "YLyU0jll"
+          ]
+        }
+      ],
+      "hash": "fe46ed4a"
+    },
+    "60585": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_3TVTT2rE",
+          "answer": "I'm not"
+        },
+        {
+          "idx": "zty_fb_73ypc9hP",
+          "answer": "Are you"
+        },
+        {
+          "idx": "zty_fb_R4kIBHpt",
+          "answer": "are they"
+        },
+        {
+          "idx": "zty_fb_xaTc4BpW",
+          "answer": "He isn't"
+        }
+      ],
+      "hash": "edc0c934"
+    },
+    "60586": {
+      "type": "fill_dialog",
+      "answer": [
+        {
+          "idx": "zty_fb_2HKPCChx",
+          "answer": "Chile"
+        },
+        {
+          "idx": "zty_fb_NEfDLLV2",
+          "answer": "Chilean"
+        },
+        {
+          "idx": "zty_fb_dxbVNz9N",
+          "answer": "Canadian"
+        },
+        {
+          "idx": "zty_fb_MPOsXAQi",
+          "answer": "Canada"
+        },
+        {
+          "idx": "zty_fb_lojfmjDn",
+          "answer": "Canada"
+        }
+      ],
+      "hash": "45118f8c"
+    },
+    "60596": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_XAGlpiuY",
+          "answer": "Jordanian"
+        },
+        {
+          "idx": "zty_fb_nGxQi7C1",
+          "answer": "German"
+        },
+        {
+          "idx": "zty_fb_hXhBNDU4",
+          "answer": "Swiss"
+        },
+        {
+          "idx": "zty_fb_lDdF7v6T",
+          "answer": "Jamaican"
+        }
+      ],
+      "hash": "7aebfc32"
+    },
+    "60599": {
+      "type": "choice_single",
+      "answer": "f8cx0PUi",
+      "hash": "3b4ad119"
+    },
+    "60600": {
+      "type": "choice_single",
+      "answer": "TJInLQ9b",
+      "hash": "78c613fe"
+    },
+    "60601": {
+      "type": "choice_single",
+      "answer": "HdYDQYfz",
+      "hash": "38f6acc6"
+    },
+    "60602": {
+      "type": "choice_single",
+      "answer": "Xi3Q6mIx",
+      "hash": "2b59de90"
+    },
+    "60603": {
+      "type": "choice_single",
+      "answer": "61wCa2Sx",
+      "hash": "5a405380"
+    },
+    "60606": {
+      "type": "fill_image",
+      "answer": [
+        {
+          "idx": "aMoLzwOa",
+          "answer": "happy"
+        },
+        {
+          "idx": "AmHJ1yIM",
+          "answer": "unhappy"
+        },
+        {
+          "idx": "C4VeSGnr",
+          "answer": "interesting"
+        },
+        {
+          "idx": "pnAGNSgT",
+          "answer": "boring"
+        },
+        {
+          "idx": "vq1aas2m",
+          "answer": "rich"
+        },
+        {
+          "idx": "ul1dktZJ",
+          "answer": "poor"
+        },
+        {
+          "idx": "Hf3FmOWd",
+          "answer": "safe"
+        },
+        {
+          "idx": "XW2CUsKK",
+          "answer": "dangerous"
+        }
+      ],
+      "hash": "bd402eb7"
+    },
+    "60609": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_fUcqtEw6",
+          "answer": "interesting"
+        },
+        {
+          "idx": "zty_fb_bT56QYpY",
+          "answer": "an easy"
+        },
+        {
+          "idx": "zty_fb_LSSK3jLe",
+          "answer": "good"
+        },
+        {
+          "idx": "zty_fb_j0RdS3pJ",
+          "answer": "rich"
+        },
+        {
+          "idx": "zty_fb_ZY3sz8T3",
+          "answer": "a difficult"
+        },
+        {
+          "idx": "zty_fb_j8HTCw2z",
+          "answer": "interesting"
+        }
+      ],
+      "hash": "e6a55287"
+    },
+    "60610": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_34zJleCD",
+          "answer": "My"
+        },
+        {
+          "idx": "zty_fb_J5WNMGxX",
+          "answer": "His"
+        },
+        {
+          "idx": "zty_fb_fBkm2vcm",
+          "answer": "Their"
+        },
+        {
+          "idx": "zty_fb_kqu3MkrM",
+          "answer": "your"
+        },
+        {
+          "idx": "zty_fb_2bX3CRAs",
+          "answer": "Her"
+        }
+      ],
+      "hash": "4003d451"
+    },
+    "60653": {
+      "type": "choice_single",
+      "answer": "iYsun1jZ",
+      "hash": "b90a6025"
+    },
+    "60654": {
+      "type": "choice_single",
+      "answer": "kGQ2Qpcf",
+      "hash": "ff48f65b"
+    },
+    "60655": {
+      "type": "choice_single",
+      "answer": "vKw0WyS8",
+      "hash": "fb2be5c7"
+    },
+    "60659": {
+      "type": "essay_questions_answers",
+      "answer": {
+        "answer": "Peter: pilot, farmer\nRimii: singer, student, actress\nTanya: student, musician",
+        "annex": []
+      },
+      "hash": "e411e0c1"
+    },
+    "60660": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "80EkRJtS",
+          "answer": "cZxxmPmC"
+        },
+        {
+          "idx": "A9L69wGA",
+          "answer": "xyfFEWmg"
+        },
+        {
+          "idx": "TX53VGVE",
+          "answer": "xyfFEWmg"
+        },
+        {
+          "idx": "tEdyvZk9",
+          "answer": "cZxxmPmC"
+        },
+        {
+          "idx": "fbsqFQRn",
+          "answer": "cZxxmPmC"
+        },
+        {
+          "idx": "THh2ziap",
+          "answer": "cZxxmPmC"
+        }
+      ],
+      "hash": "f64c10cc"
+    },
+    "60661": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_L8ETELfQ",
+          "answer": "lucky"
+        },
+        {
+          "idx": "zty_fb_OnhG41OL",
+          "answer": "a pilot"
+        },
+        {
+          "idx": "zty_fb_yaW1k8Bv",
+          "answer": "a farmer"
+        },
+        {
+          "idx": "zty_fb_9OOUTQXc",
+          "answer": "an airplane"
+        },
+        {
+          "idx": "zty_fb_LtmEWuvW",
+          "answer": "airplane"
+        },
+        {
+          "idx": "zty_fb_Eht4mBD1",
+          "answer": "an actress"
+        },
+        {
+          "idx": "zty_fb_DVmQAc3V",
+          "answer": "Indian"
+        },
+        {
+          "idx": "zty_fb_4tBoYZiw",
+          "answer": "an actress's life is exciting"
+        },
+        {
+          "idx": "zty_fb_oEp2ozFe",
+          "answer": "difficult"
+        },
+        {
+          "idx": "zty_fb_XxYUOjMV",
+          "answer": "an engineer"
+        },
+        {
+          "idx": "zty_fb_K9ChD6Mg",
+          "answer": "a musician"
+        },
+        {
+          "idx": "zty_fb_q73cQZha",
+          "answer": "musicians"
+        },
+        {
+          "idx": "zty_fb_LXJcnB6s",
+          "answer": "musicians"
+        },
+        {
+          "idx": "zty_fb_GoXpwXXU",
+          "answer": "Engineer"
+        },
+        {
+          "idx": "zty_fb_xVH49w7W",
+          "answer": "musician"
+        },
+        {
+          "idx": "zty_fb_ShwrjYxg",
+          "answer": "a decision"
+        }
+      ],
+      "hash": "4459ab31"
+    },
+    "60663": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_G8lZjQ8A",
+          "answer": "a farmer"
+        },
+        {
+          "idx": "zty_fb_5rJvrprM",
+          "answer": "an airplane"
+        },
+        {
+          "idx": "zty_fb_Hictr49N",
+          "answer": "an actress"
+        },
+        {
+          "idx": "zty_fb_fo8yo6rL",
+          "answer": "Yes, it is"
+        },
+        {
+          "idx": "zty_fb_Ube0WHbk",
+          "answer": "American"
+        },
+        {
+          "idx": "zty_fb_VGdpBNR1",
+          "answer": "a musician"
+        }
+      ],
+      "hash": "d66184bb"
+    },
+    "60666": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_99ctgCgK",
+          "answer": "Brazilian"
+        },
+        {
+          "idx": "zty_fb_YuhhBm3p",
+          "answer": "she is a dancer"
+        },
+        {
+          "idx": "zty_fb_nAILh2qi",
+          "answer": "Jordanian"
+        },
+        {
+          "idx": "zty_fb_Dn17hNVN",
+          "answer": "he is a doctor"
+        }
+      ],
+      "hash": "5771e732"
+    },
+    "60669": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "Q4xABQKR",
+          "answer": "jVnUvVbD"
+        },
+        {
+          "idx": "tNiVQk7Q",
+          "answer": "kOSsHmBF"
+        },
+        {
+          "idx": "z0lrmzat",
+          "answer": "J3wVKVzi"
+        },
+        {
+          "idx": "TC0l12l5",
+          "answer": "m9kBPDdY"
+        },
+        {
+          "idx": "jccmPaXS",
+          "answer": "0c6xnkOd"
+        },
+        {
+          "idx": "tDXs0Klz",
+          "answer": "Wc0rECOS"
+        },
+        {
+          "idx": "Sgw8QGyj",
+          "answer": "HDr3TayU"
+        }
+      ],
+      "hash": "0043d3df"
+    },
+    "60698": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_v38J19D3",
+          "answer": "divers"
+        },
+        {
+          "idx": "zty_fb_YYtodeRp",
+          "answer": "seafood"
+        },
+        {
+          "idx": "zty_fb_sEj5PSek",
+          "answer": "tour guide"
+        }
+      ],
+      "hash": "c23a8660"
+    },
+    "60699": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "tB1kWs20",
+          "answer": "r7MhDeTN"
+        },
+        {
+          "idx": "8VzX71Ex",
+          "answer": "JfSxW9tc"
+        },
+        {
+          "idx": "No4RKWX7",
+          "answer": "JfSxW9tc"
+        },
+        {
+          "idx": "zNdDqEyf",
+          "answer": "JfSxW9tc"
+        },
+        {
+          "idx": "Mnft025p",
+          "answer": "JfSxW9tc"
+        }
+      ],
+      "hash": "5e038c6b"
+    },
+    "60700": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_bY9hKGXd",
+          "answer": "dive into"
+        },
+        {
+          "idx": "zty_fb_AeUUNHKS",
+          "answer": "dangerous"
+        },
+        {
+          "idx": "zty_fb_C0bspHX5",
+          "answer": "hold their breath"
+        },
+        {
+          "idx": "zty_fb_ouTgUK8Y",
+          "answer": "made their living"
+        },
+        {
+          "idx": "zty_fb_ECFNNSWK",
+          "answer": "dive into"
+        },
+        {
+          "idx": "zty_fb_Eh0TDlUA",
+          "answer": "divers"
+        }
+      ],
+      "hash": "917878de"
+    },
+    "60703": {
+      "type": "choice_single",
+      "answer": "09AmJjek",
+      "hash": "81535398"
+    },
+    "60704": {
+      "type": "choice_single",
+      "answer": "IyxPPmYT",
+      "hash": "f2b7fe4c"
+    },
+    "60705": {
+      "type": "choice_single",
+      "answer": "tXpnROo2",
+      "hash": "358f4c7b"
+    },
+    "60706": {
+      "type": "choice_single",
+      "answer": "gTnmXUPC",
+      "hash": "78133ff0"
+    },
+    "60707": {
+      "type": "choice_single",
+      "answer": "Y6ffQXX3",
+      "hash": "b8697391"
+    },
+    "60709": {
+      "type": "choice_single",
+      "answer": "DHGCrUDo",
+      "hash": "2e4cd405"
+    },
+    "60710": {
+      "type": "choice_single",
+      "answer": "iNfNWlv8",
+      "hash": "5219fc59"
+    },
+    "60711": {
+      "type": "choice_single",
+      "answer": "SoZ47cjL",
+      "hash": "f9281c18"
+    },
+    "60712": {
+      "type": "choice_single",
+      "answer": "JSiFdxAK",
+      "hash": "69a7c28f"
+    },
+    "60713": {
+      "type": "choice_single",
+      "answer": "UgDcxYzh",
+      "hash": "5e71dd0b"
+    },
+    "60718": {
+      "type": "choice_single",
+      "answer": "UMQ4TsIR",
+      "hash": "356d7aa3"
+    },
+    "60719": {
+      "type": "choice_single",
+      "answer": "T0ChEdqt",
+      "hash": "204885fa"
+    },
+    "60720": {
+      "type": "choice_single",
+      "answer": "f8Malngc",
+      "hash": "d26ce565"
+    },
+    "60721": {
+      "type": "choice_single",
+      "answer": "Vwr8kYaM",
+      "hash": "040e80ee"
+    },
+    "60722": {
+      "type": "choice_single",
+      "answer": "oKQu1ViI",
+      "hash": "6ebffd2a"
+    },
+    "60724": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_3FT6eVAb",
+          "answer": "graduated from"
+        },
+        {
+          "idx": "zty_fb_XsgNclKk",
+          "answer": "Vocational College"
+        },
+        {
+          "idx": "zty_fb_VM6EdV0M",
+          "answer": "a diploma"
+        },
+        {
+          "idx": "zty_fb_DWnnlOoE",
+          "answer": "Business Management"
+        },
+        {
+          "idx": "zty_fb_qy0inzQ9",
+          "answer": "practical skills"
+        },
+        {
+          "idx": "zty_fb_g5o4m7sY",
+          "answer": "hands-on"
+        },
+        {
+          "idx": "zty_fb_e49lWPgg",
+          "answer": "business operations"
+        },
+        {
+          "idx": "zty_fb_DsVhxuHJ",
+          "answer": "customer service"
+        },
+        {
+          "idx": "zty_fb_cDSLZiCC",
+          "answer": "align with"
+        },
+        {
+          "idx": "zty_fb_RMIIPUKt",
+          "answer": "employee growth"
+        },
+        {
+          "idx": "zty_fb_EhKOob0l",
+          "answer": "teamwork"
+        },
+        {
+          "idx": "zty_fb_UgG23cgh",
+          "answer": "apply"
+        }
+      ],
+      "hash": "ff291152"
+    },
+    "60726": {
+      "type": "choice_single",
+      "answer": "YjCTqhaV",
+      "hash": "4064445f"
+    },
+    "60727": {
+      "type": "choice_single",
+      "answer": "MPJud8tl",
+      "hash": "7ddba9ff"
+    },
+    "60728": {
+      "type": "choice_single",
+      "answer": "U56T9X3o",
+      "hash": "3faeb0f1"
+    },
+    "60729": {
+      "type": "choice_single",
+      "answer": "Zj1zO0iC",
+      "hash": "3d9ebb85"
+    },
+    "60730": {
+      "type": "essay_translate",
+      "answer": {
+        "answer": "贵公司是行业的领军者，重视员工发展并鼓励团队合作，我对此非常欣赏。我真诚期待有机会加入贵团队，因为我相信这份工作将有助于我的成长，并让我运用所学知识。",
+        "annex": []
+      },
+      "hash": "d2b911ae"
+    },
+    "60731": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "5lamhwTY",
+          "answer": "PNr3z7rf"
+        },
+        {
+          "idx": "JhWALTmq",
+          "answer": "rUAKYLi9"
+        },
+        {
+          "idx": "ePtglnlY",
+          "answer": "zRlQW6ck"
+        },
+        {
+          "idx": "jEz74vWM",
+          "answer": "d81ibjGS"
+        }
+      ],
+      "hash": "b693d562"
+    },
+    "60732": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_WervMVi1",
+          "answer": "connection"
+        },
+        {
+          "idx": "zty_fb_8yddyq4O",
+          "answer": "record"
+        },
+        {
+          "idx": "zty_fb_6TtInKlb",
+          "answer": "community"
+        },
+        {
+          "idx": "zty_fb_clSmuLwv",
+          "answer": "virtual"
+        },
+        {
+          "idx": "zty_fb_kXAQpn4T",
+          "answer": "post"
+        }
+      ],
+      "hash": "c7564118"
+    },
+    "60733": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_hZXWOL4S",
+          "answer": "Britlin"
+        },
+        {
+          "idx": "zty_fb_qiltgnuE",
+          "answer": "connect"
+        },
+        {
+          "idx": "zty_fb_9nPgzDAt",
+          "answer": "singers"
+        },
+        {
+          "idx": "zty_fb_wrxH6Wt8",
+          "answer": "Jordan"
+        },
+        {
+          "idx": "zty_fb_hmvKQtFU",
+          "answer": "Malta"
+        },
+        {
+          "idx": "zty_fb_bgJxaYOb",
+          "answer": "Sleep"
+        }
+      ],
+      "hash": "35aa8884"
+    },
+    "60734": {
+      "type": "correction_error",
+      "answer": [
+        {
+          "idx": "6zjGWS2c",
+          "val": [
+            {
+              "error": "choir",
+              "right": "virtual choir"
+            }
+          ]
+        },
+        {
+          "idx": "uf1ZARc2",
+          "val": [
+            {
+              "error": "the same time",
+              "right": "different times"
+            }
+          ]
+        },
+        {
+          "idx": "aApeACj9",
+          "val": [
+            {
+              "error": "did not make",
+              "right": "made"
+            }
+          ]
+        },
+        {
+          "idx": "uMN8RWbh",
+          "val": [
+            {
+              "error": "are now good friends",
+              "right": "sang together"
+            }
+          ]
+        }
+      ],
+      "hash": "fd494de9"
+    },
+    "60737": {
+      "type": "choice_single",
+      "answer": "gWdGueo1",
+      "hash": "2b6ae5a2"
+    },
+    "60738": {
+      "type": "choice_single",
+      "answer": "TEEO8CAC",
+      "hash": "a169cd20"
+    },
+    "60739": {
+      "type": "choice_single",
+      "answer": "SFG8hmfN",
+      "hash": "b2e82b85"
+    },
+    "60740": {
+      "type": "choice_single",
+      "answer": "Pjun6Wv5",
+      "hash": "d1c5f695"
+    },
+    "60741": {
+      "type": "choice_single",
+      "answer": "2KM1pRRN",
+      "hash": "fef37502"
+    },
+    "60743": {
+      "type": "choice_single",
+      "answer": "IjZQou6z",
+      "hash": "acc2a497"
+    },
+    "60744": {
+      "type": "choice_single",
+      "answer": "JjoxWDi9",
+      "hash": "f2dc0cac"
+    },
+    "60745": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "BToHbQnq",
+          "answer": "gUwJK7dT"
+        },
+        {
+          "idx": "uim4CYeO",
+          "answer": "Coj68Y05"
+        },
+        {
+          "idx": "gGuSBLwc",
+          "answer": "Qpqh4Sc0"
+        },
+        {
+          "idx": "Pzu2k4CT",
+          "answer": "vvGSM37A"
+        },
+        {
+          "idx": "WgsjUEsR",
+          "answer": "uKAjtJyD"
+        },
+        {
+          "idx": "6uyxd2Nb",
+          "answer": "911NsqP3"
+        },
+        {
+          "idx": "CjnAFE7P",
+          "answer": "JBLLBYfS"
+        },
+        {
+          "idx": "y56f54Xe",
+          "answer": "ANub2JRY"
+        },
+        {
+          "idx": "AIxsKU3o",
+          "answer": "sqOmZlq1"
+        },
+        {
+          "idx": "92zORNrU",
+          "answer": "BHD6an7c"
+        },
+        {
+          "idx": "zC6QszgE",
+          "answer": "NUjJ8ET2"
+        },
+        {
+          "idx": "4nmtheGh",
+          "answer": "NP4JEpMi"
+        }
+      ],
+      "hash": "30f57f50"
+    },
+    "60750": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_kRAQldMu",
+          "answer": "get up"
+        },
+        {
+          "idx": "zty_fb_DI1uy5KJ",
+          "answer": "at"
+        }
+      ],
+      "hash": "af508ed9"
+    },
+    "60751": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_OkCG0HHR",
+          "answer": "Do"
+        },
+        {
+          "idx": "zty_fb_3M7sWrJN",
+          "answer": "don't"
+        }
+      ],
+      "hash": "b425b3c5"
+    },
+    "60752": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_2TELToGS",
+          "answer": "go to bed"
+        },
+        {
+          "idx": "zty_fb_A1uyTp1x",
+          "answer": "don't go"
+        }
+      ],
+      "hash": "ac1e980c"
+    },
+    "60753": {
+      "type": "fill_dialog",
+      "answer": [
+        {
+          "idx": "zty_fb_DinP4Ott",
+          "answer": "a secretary"
+        },
+        {
+          "idx": "zty_fb_witzu8i2",
+          "answer": "start work"
+        },
+        {
+          "idx": "zty_fb_AGI68cU8",
+          "answer": "finish work"
+        },
+        {
+          "idx": "zty_fb_PWKEw0zr",
+          "answer": "on Saturdays"
+        },
+        {
+          "idx": "zty_fb_nJDASGhg",
+          "answer": "watch TV"
+        },
+        {
+          "idx": "zty_fb_nW22aMIa",
+          "answer": "go to the movies"
+        }
+      ],
+      "hash": "a9ba943d"
+    },
+    "60757": {
+      "type": "choice_single",
+      "answer": "E5IGKSOf",
+      "hash": "250fe3ce"
+    },
+    "60759": {
+      "type": "choice_single",
+      "answer": "Tew6bsQJ",
+      "hash": "d7d9623c"
+    },
+    "60760": {
+      "type": "choice_single",
+      "answer": "M2KAG2Ow",
+      "hash": "0a7e8ee5"
+    },
+    "60761": {
+      "type": "choice_single",
+      "answer": "ajvF4qMa",
+      "hash": "1dc999f1"
+    },
+    "60762": {
+      "type": "choice_single",
+      "answer": "zYSbSane",
+      "hash": "f5afc336"
+    },
+    "60763": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "TimNvlLc",
+          "answer": "jeh9mYyD"
+        },
+        {
+          "idx": "bSE21tuZ",
+          "answer": "tNRJ0bn9"
+        },
+        {
+          "idx": "zpIhmRgA",
+          "answer": "3DZTtEHF"
+        },
+        {
+          "idx": "c5YYkoUk",
+          "answer": "3DZTtEHF"
+        },
+        {
+          "idx": "JTexzu2N",
+          "answer": "jeh9mYyD"
+        },
+        {
+          "idx": "8MW5R8C2",
+          "answer": "jeh9mYyD"
+        },
+        {
+          "idx": "DOVIITZj",
+          "answer": "tNRJ0bn9"
+        }
+      ],
+      "hash": "5a4b285b"
+    },
+    "60766": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_n2Wg4BN4",
+          "answer": "Do you get up at eight o'clock on the weekend / on weekends?"
+        },
+        {
+          "idx": "zty_fb_0tCjn7Sg",
+          "answer": "Do you watch TV on Sunday mornings?"
+        },
+        {
+          "idx": "zty_fb_yBU3KSBT",
+          "answer": "Do you take a nap in the afternoon on the weekend / on weekends?"
+        },
+        {
+          "idx": "zty_fb_aGVQSYRD",
+          "answer": "Do you eat out on the weekend / on weekends?"
+        }
+      ],
+      "hash": "30866ec2"
+    },
+    "60768": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "uivFoMOv",
+          "answer": "sJRlasZq"
+        },
+        {
+          "idx": "iPaCj8YZ",
+          "answer": "YvPJUklp"
+        },
+        {
+          "idx": "rMAwo7Zd",
+          "answer": "UR06PRM0"
+        },
+        {
+          "idx": "tYMtPb9X",
+          "answer": "5edefCMk"
+        },
+        {
+          "idx": "WZA7pAYh",
+          "answer": "cYY44E8r"
+        },
+        {
+          "idx": "c5OfVp1R",
+          "answer": "MU9FfQKv"
+        },
+        {
+          "idx": "JfREE0DO",
+          "answer": "px5alBOg"
+        },
+        {
+          "idx": "CkwPxbHU",
+          "answer": "OGSahhhg"
+        }
+      ],
+      "hash": "03b22976"
+    },
+    "60769": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_f3JhwdE5",
+          "answer": "magnificent"
+        },
+        {
+          "idx": "zty_fb_qDjqnMDI",
+          "answer": "performance"
+        },
+        {
+          "idx": "zty_fb_ehPFhtUR",
+          "answer": "breakthrough"
+        }
+      ],
+      "hash": "ebf307ee"
+    },
+    "60772": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_IOynJzdg",
+          "answer": "I always go to class on time."
+        }
+      ],
+      "hash": "799844f3"
+    },
+    "60773": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_Gw9S2zt9",
+          "answer": "She usually does her homework before going to bed."
+        }
+      ],
+      "hash": "c821f262"
+    },
+    "60774": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_zG2qL547",
+          "answer": "We often go to the library to study for exams."
+        }
+      ],
+      "hash": "eb87baf4"
+    },
+    "60775": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_EFqDIisC",
+          "answer": "I sometimes do research with my classmates."
+        }
+      ],
+      "hash": "06ee879d"
+    },
+    "60776": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_Ai2aWfwy",
+          "answer": "She never takes notes during lectures."
+        }
+      ],
+      "hash": "476bd0df"
+    },
+    "60777": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "MQ5W0xNC",
+          "answer": [
+            "8KhYkFgb"
+          ]
+        },
+        {
+          "idx": "bCHQE1go",
+          "answer": [
+            "JG0WEdw4"
+          ]
+        },
+        {
+          "idx": "Qpn2WpZO",
+          "answer": [
+            "8gxGo4mR"
+          ]
+        },
+        {
+          "idx": "3WWwe2zx",
+          "answer": [
+            "f3glZPF9"
+          ]
+        },
+        {
+          "idx": "hQ4GZrsm",
+          "answer": [
+            "YjOSOnjI"
+          ]
+        }
+      ],
+      "hash": "bb79bfa7"
+    },
+    "60780": {
+      "type": "choice_single",
+      "answer": "GyTrkIpO",
+      "hash": "daef66ac"
+    },
+    "60781": {
+      "type": "choice_single",
+      "answer": "ew5cLsTZ",
+      "hash": "a9465c75"
+    },
+    "60782": {
+      "type": "choice_single",
+      "answer": "htGBipks",
+      "hash": "899c9e6d"
+    },
+    "60788": {
+      "type": "choice_single",
+      "answer": "oaWn3GhI",
+      "hash": "fbd683dc"
+    },
+    "60789": {
+      "type": "choice_single",
+      "answer": "UKyQbF57",
+      "hash": "e464912f"
+    },
+    "60790": {
+      "type": "choice_single",
+      "answer": "80yzLHhz",
+      "hash": "958047ee"
+    },
+    "60791": {
+      "type": "choice_single",
+      "answer": "Sqz0eHAQ",
+      "hash": "6aca54c9"
+    },
+    "60792": {
+      "type": "choice_single",
+      "answer": "Cv464u6s",
+      "hash": "b1987e4d"
+    },
+    "60793": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_TR2a916m",
+          "answer": "composer"
+        },
+        {
+          "idx": "zty_fb_i8bMYX9B",
+          "answer": "conductor"
+        },
+        {
+          "idx": "zty_fb_nKqg1A1z",
+          "answer": "all around the world"
+        },
+        {
+          "idx": "zty_fb_bAfqmUFl",
+          "answer": "read music"
+        },
+        {
+          "idx": "zty_fb_48NbKuMF",
+          "answer": "played instruments"
+        },
+        {
+          "idx": "zty_fb_MiimuxID",
+          "answer": "pop band"
+        },
+        {
+          "idx": "zty_fb_h68bLwFJ",
+          "answer": "conductor"
+        },
+        {
+          "idx": "zty_fb_WcvwUb4T",
+          "answer": "the college's choir"
+        },
+        {
+          "idx": "zty_fb_kWU3yd9Q",
+          "answer": "choir"
+        },
+        {
+          "idx": "zty_fb_faxSn538",
+          "answer": "choir"
+        },
+        {
+          "idx": "zty_fb_bQBgA69m",
+          "answer": "surprise"
+        },
+        {
+          "idx": "zty_fb_bipz0OJs",
+          "answer": "choral music"
+        },
+        {
+          "idx": "zty_fb_fwRisrlZ",
+          "answer": "read music"
+        },
+        {
+          "idx": "zty_fb_lYqndV37",
+          "answer": "write musical pieces"
+        },
+        {
+          "idx": "zty_fb_EaztEL6t",
+          "answer": "a successful composer and conductor"
+        },
+        {
+          "idx": "zty_fb_9kKrneQ7",
+          "answer": "choir"
+        },
+        {
+          "idx": "zty_fb_65cUaz34",
+          "answer": "unusual"
+        },
+        {
+          "idx": "zty_fb_Q80TcSGy",
+          "answer": "virtual"
+        },
+        {
+          "idx": "zty_fb_DwX6PZAh",
+          "answer": "ages"
+        },
+        {
+          "idx": "zty_fb_SWpCuoTL",
+          "answer": "countries"
+        },
+        {
+          "idx": "zty_fb_kQLg50G8",
+          "answer": "professions"
+        },
+        {
+          "idx": "zty_fb_LfuwhKBR",
+          "answer": "united"
+        },
+        {
+          "idx": "zty_fb_EQEESbtG",
+          "answer": "desire"
+        },
+        {
+          "idx": "zty_fb_Jza7hxpY",
+          "answer": "worldwide community"
+        }
+      ],
+      "hash": "e7d1a077"
+    },
+    "60794": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_ujDmQYFj",
+          "answer": "using choral music to join people together from all around the world"
+        },
+        {
+          "idx": "zty_fb_D5MOZ1x4",
+          "answer": "rock or pop band"
+        },
+        {
+          "idx": "zty_fb_fJvmaCg5",
+          "answer": "beautiful and interesting"
+        },
+        {
+          "idx": "zty_fb_5ADe1sbG",
+          "answer": "virtual"
+        },
+        {
+          "idx": "zty_fb_oiCN26vY",
+          "answer": "their love of singing and their desire to be part of a worldwide community"
+        }
+      ],
+      "hash": "031c1e45"
+    },
+    "60795": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_oohQToko",
+          "answer": "get up"
+        },
+        {
+          "idx": "zty_fb_JCddQ80c",
+          "answer": "take a shower"
+        },
+        {
+          "idx": "zty_fb_FoYQxGH5",
+          "answer": "eat breakfast"
+        },
+        {
+          "idx": "zty_fb_In6XDXiK",
+          "answer": "listen to"
+        }
+      ],
+      "hash": "9b9c90df"
+    },
+    "60796": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_Wlyb9yTm",
+          "answer": "investigate"
+        },
+        {
+          "idx": "zty_fb_HMLjBnYI",
+          "answer": "survey"
+        },
+        {
+          "idx": "zty_fb_5bNZK4PG",
+          "answer": "aircraft"
+        },
+        {
+          "idx": "zty_fb_61THGIwe",
+          "answer": "mission"
+        }
+      ],
+      "hash": "de1cd558"
+    },
+    "60798": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "ZBDjNbyV",
+          "answer": "Ypn2WsWp"
+        },
+        {
+          "idx": "tdczCbNQ",
+          "answer": "tMeooFiv"
+        },
+        {
+          "idx": "HJZ0CwJk",
+          "answer": "whMGYEd3"
+        },
+        {
+          "idx": "sNAtqgNH",
+          "answer": "wkIMqDds"
+        },
+        {
+          "idx": "NyPfWIOE",
+          "answer": "Um2SIfMT"
+        },
+        {
+          "idx": "fOtq7JDS",
+          "answer": "tSHZkJcL"
+        }
+      ],
+      "hash": "a57320e5"
+    },
+    "60800": {
+      "type": "choice_single",
+      "answer": "hiQlgDWI",
+      "hash": "b054f913"
+    },
+    "60801": {
+      "type": "choice_single",
+      "answer": "9UIpj3II",
+      "hash": "a324920c"
+    },
+    "60802": {
+      "type": "choice_single",
+      "answer": "DtPjrYps",
+      "hash": "4f2e9c10"
+    },
+    "60803": {
+      "type": "choice_single",
+      "answer": "RLa9EuNj",
+      "hash": "ac065730"
+    },
+    "60804": {
+      "type": "choice_single",
+      "answer": "5iDUldG4",
+      "hash": "8fe7ae2a"
+    },
+    "60805": {
+      "type": "fill_dialog",
+      "answer": [
+        {
+          "idx": "zty_fb_OFqel3EJ",
+          "answer": "naughty"
+        },
+        {
+          "idx": "zty_fb_mA60FEw5",
+          "answer": "take a nap"
+        },
+        {
+          "idx": "zty_fb_n6wveFRs",
+          "answer": "sit still"
+        },
+        {
+          "idx": "zty_fb_JSF8kI98",
+          "answer": "kneeling down"
+        },
+        {
+          "idx": "zty_fb_vy4myKUk",
+          "answer": "frighten"
+        },
+        {
+          "idx": "zty_fb_9bwNlUzW",
+          "answer": "electric"
+        },
+        {
+          "idx": "zty_fb_RTjU3Rau",
+          "answer": "cables"
+        },
+        {
+          "idx": "zty_fb_zyMEsbWY",
+          "answer": "wear costumes"
+        },
+        {
+          "idx": "zty_fb_DddBKgjN",
+          "answer": "decorate"
+        }
+      ],
+      "hash": "2223f156"
+    },
+    "60808": {
+      "type": "choice_single",
+      "answer": "NjM8fhV2",
+      "hash": "e7f6e3b3"
+    },
+    "60809": {
+      "type": "choice_single",
+      "answer": "ELcrmn8E",
+      "hash": "606bd8c2"
+    },
+    "60810": {
+      "type": "choice_single",
+      "answer": "OunfZpUN",
+      "hash": "57ed91d0"
+    },
+    "60811": {
+      "type": "choice_single",
+      "answer": "eh0YyzA5",
+      "hash": "da5b0bc1"
+    },
+    "60812": {
+      "type": "choice_single",
+      "answer": "EyP8Nw4D",
+      "hash": "93114a1b"
+    },
+    "60814": {
+      "type": "choice_single",
+      "answer": "x4nJc95y",
+      "hash": "7a3076ef"
+    },
+    "60815": {
+      "type": "choice_single",
+      "answer": "5HSNXvEN",
+      "hash": "7770e531"
+    },
+    "60816": {
+      "type": "choice_single",
+      "answer": "RUxQnrqG",
+      "hash": "eabda9b8"
+    },
+    "60817": {
+      "type": "choice_single",
+      "answer": "l63Yco5Y",
+      "hash": "f378b0b4"
+    },
+    "60818": {
+      "type": "choice_single",
+      "answer": "caivo2Bw",
+      "hash": "8254bd43"
+    },
+    "60822": {
+      "type": "choice_single",
+      "answer": "kMzLhSZf",
+      "hash": "6c3ef997"
+    },
+    "60823": {
+      "type": "choice_single",
+      "answer": "NKZeFPrA",
+      "hash": "cf54c955"
+    },
+    "60824": {
+      "type": "choice_single",
+      "answer": "vknUtSvl",
+      "hash": "3ec93052"
+    },
+    "60825": {
+      "type": "choice_single",
+      "answer": "n36wYTQj",
+      "hash": "34ac4b54"
+    },
+    "60826": {
+      "type": "choice_single",
+      "answer": "ECDJXydU",
+      "hash": "84844f4e"
+    },
+    "60827": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_CEM9LQlT",
+          "answer": "marketing"
+        },
+        {
+          "idx": "zty_fb_RYOYrVra",
+          "answer": "finance"
+        },
+        {
+          "idx": "zty_fb_iRBGt336",
+          "answer": "accounting"
+        },
+        {
+          "idx": "zty_fb_I6ZwkV7n",
+          "answer": "budgets"
+        },
+        {
+          "idx": "zty_fb_7FjAHeD2",
+          "answer": "promote"
+        },
+        {
+          "idx": "zty_fb_mTdtFw8b",
+          "answer": "group projects"
+        },
+        {
+          "idx": "zty_fb_rfMJSBI3",
+          "answer": "promotional"
+        },
+        {
+          "idx": "zty_fb_LLgfIGLi",
+          "answer": "budgeting"
+        },
+        {
+          "idx": "zty_fb_msM9oU7F",
+          "answer": "client engagement"
+        },
+        {
+          "idx": "zty_fb_vl2SZKq3",
+          "answer": "interned"
+        },
+        {
+          "idx": "zty_fb_IbHPSaOT",
+          "answer": "assistant"
+        },
+        {
+          "idx": "zty_fb_TTPcuLUE",
+          "answer": "managing files"
+        },
+        {
+          "idx": "zty_fb_nxL2eHcs",
+          "answer": "well-structured"
+        },
+        {
+          "idx": "zty_fb_INCt7HLt",
+          "answer": "leisure"
+        },
+        {
+          "idx": "zty_fb_JpMGAcRv",
+          "answer": "motivated"
+        },
+        {
+          "idx": "zty_fb_Ju7gTLzd",
+          "answer": "refreshed"
+        },
+        {
+          "idx": "zty_fb_G67pSXni",
+          "answer": "challenges"
+        },
+        {
+          "idx": "zty_fb_wSjWYTIJ",
+          "answer": "educational"
+        }
+      ],
+      "hash": "bf139a65"
+    },
+    "60829": {
+      "type": "choice_single",
+      "answer": "IaCXLlTm",
+      "hash": "dbe942a9"
+    },
+    "60830": {
+      "type": "choice_single",
+      "answer": "NkcySZ3k",
+      "hash": "b7a8cf43"
+    },
+    "60831": {
+      "type": "choice_single",
+      "answer": "IaDWM5w0",
+      "hash": "1ffb6702"
+    },
+    "60832": {
+      "type": "choice_single",
+      "answer": "YCMr9s1o",
+      "hash": "0bb999db"
+    },
+    "60833": {
+      "type": "essay_translate",
+      "answer": {
+        "answer": "我们的日程安排非常合理。我在完成课堂项目的同时，也会抽时间参加体育活动和放松身心。这让我始终充满动力、精神焕发，并且为应对实际工作的挑战做好了充分准备。",
+        "annex": []
+      },
+      "hash": "ef169ca3"
+    },
+    "60835": {
+      "type": "choice_single",
+      "answer": "5tNUeoIH",
+      "hash": "9ba746b7"
+    },
+    "60836": {
+      "type": "choice_single",
+      "answer": "e7clT4PQ",
+      "hash": "e3dff804"
+    },
+    "60837": {
+      "type": "choice_single",
+      "answer": "BQvCCER3",
+      "hash": "205b74a2"
+    },
+    "60838": {
+      "type": "choice_single",
+      "answer": "GHfRWhx0",
+      "hash": "be560cf8"
+    },
+    "60839": {
+      "type": "choice_single",
+      "answer": "SqEsQQL7",
+      "hash": "7d12bbbc"
+    },
+    "60841": {
+      "type": "choice_single",
+      "answer": "QPuhPshw",
+      "hash": "9c703bd5"
+    },
+    "60842": {
+      "type": "choice_single",
+      "answer": "GwVdV5gs",
+      "hash": "116a67dd"
+    },
+    "60844": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_6N1tyPAo",
+          "answer": "swimming"
+        },
+        {
+          "idx": "zty_fb_WS5Qxl0I",
+          "answer": "playing soccer"
+        }
+      ],
+      "hash": "aff83ef3"
+    },
+    "60845": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_9Tvi2W0i",
+          "answer": "climbing"
+        },
+        {
+          "idx": "zty_fb_V9m51K9I",
+          "answer": "hiking"
+        }
+      ],
+      "hash": "3794a83d"
+    },
+    "60846": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_1d7XJUmf",
+          "answer": "taking a break"
+        },
+        {
+          "idx": "zty_fb_VXzuP8Tm",
+          "answer": "lifting weights"
+        },
+        {
+          "idx": "zty_fb_S0ZdXRbk",
+          "answer": "jogging"
+        }
+      ],
+      "hash": "d4e4bcac"
+    },
+    "60847": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "nBqVEz6n",
+          "answer": "Xx57aWiN"
+        },
+        {
+          "idx": "XySUNPYt",
+          "answer": "QqeXPIm5"
+        },
+        {
+          "idx": "hz5OtzJb",
+          "answer": "kYKitHcW"
+        },
+        {
+          "idx": "2l9j1vDO",
+          "answer": "6yUHwVFw"
+        },
+        {
+          "idx": "fw6EJaRt",
+          "answer": "FeMxjJce"
+        },
+        {
+          "idx": "1lr0nxia",
+          "answer": "MjRoR46V"
+        },
+        {
+          "idx": "BTIMY1CW",
+          "answer": "knsUaUYW"
+        }
+      ],
+      "hash": "6e60a667"
+    },
+    "60848": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_thicKkTm",
+          "answer": "lifting weights"
+        },
+        {
+          "idx": "zty_fb_q6ikmK7t",
+          "answer": "swimming"
+        },
+        {
+          "idx": "zty_fb_WVBTn3GS",
+          "answer": "playing soccer"
+        },
+        {
+          "idx": "zty_fb_hrvMxn1z",
+          "answer": "jogging"
+        },
+        {
+          "idx": "zty_fb_DywOjd7i",
+          "answer": "hiking"
+        },
+        {
+          "idx": "zty_fb_0gvVqqOk",
+          "answer": "taking a break"
+        }
+      ],
+      "hash": "5bb91fac"
+    },
+    "60849": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_CZQmkqeq",
+          "answer": "is cooking"
+        },
+        {
+          "idx": "zty_fb_EIDiyOJ6",
+          "answer": "are checking"
+        },
+        {
+          "idx": "zty_fb_9zXy03Yd",
+          "answer": "is writing"
+        },
+        {
+          "idx": "zty_fb_kcNUGHUW",
+          "answer": "is he doing"
+        },
+        {
+          "idx": "zty_fb_4Heb2Wbj",
+          "answer": "is taking"
+        }
+      ],
+      "hash": "fdfae06c"
+    },
+    "60850": {
+      "type": "fill_dialog",
+      "answer": [
+        {
+          "idx": "zty_fb_Ls1dVOrs",
+          "answer": "quiet"
+        },
+        {
+          "idx": "zty_fb_EXYJsdVz",
+          "answer": "playing basketball"
+        },
+        {
+          "idx": "zty_fb_BG04Su3R",
+          "answer": "swimming"
+        },
+        {
+          "idx": "zty_fb_kIKClN7P",
+          "answer": "playing soccer"
+        }
+      ],
+      "hash": "45b763df"
+    },
+    "60854": {
+      "type": "choice_single",
+      "answer": "cyHmOn2g",
+      "hash": "86995016"
+    },
+    "60855": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_L37XASTJ",
+          "answer": "go to the movies"
+        },
+        {
+          "idx": "zty_fb_J6s55L5q",
+          "answer": "Fridays"
+        },
+        {
+          "idx": "zty_fb_KfZ8QAZX",
+          "answer": "studies"
+        },
+        {
+          "idx": "zty_fb_JAwfGEj9",
+          "answer": "evening"
+        },
+        {
+          "idx": "zty_fb_STD5jIoJ",
+          "answer": "goes to the ball game"
+        },
+        {
+          "idx": "zty_fb_0oMb1Jby",
+          "answer": "Sundays"
+        }
+      ],
+      "hash": "82772f83"
+    },
+    "60856": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_eJEfrYv4",
+          "answer": "are ice skating"
+        },
+        {
+          "idx": "zty_fb_X0ZyRov8",
+          "answer": "is playing basketball"
+        },
+        {
+          "idx": "zty_fb_zsQXOvo2",
+          "answer": "is fixing the roof"
+        }
+      ],
+      "hash": "e0b9d858"
+    },
+    "60861": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_sCGlixJk",
+          "answer": "basketball, field hockey, lacrosse, tennis..."
+        },
+        {
+          "idx": "zty_fb_hd2t4HsV",
+          "answer": "skiing, sailing, running, dancing..."
+        },
+        {
+          "idx": "zty_fb_TzeXeY7t",
+          "answer": "kung fu, taekwondo..."
+        }
+      ],
+      "hash": "b975b2d3"
+    },
+    "60863": {
+      "type": "choice_single",
+      "answer": "YgqA8Hlw",
+      "hash": "7f0c9bfe"
+    },
+    "60864": {
+      "type": "choice_single",
+      "answer": "LMorSV0v",
+      "hash": "2d0e5a60"
+    },
+    "60865": {
+      "type": "choice_single",
+      "answer": "Mk9EfnQl",
+      "hash": "16f3add0"
+    },
+    "60866": {
+      "type": "choice_single",
+      "answer": "YDmZvX07",
+      "hash": "1a059d47"
+    },
+    "60867": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_AMavCRAz",
+          "answer": "doesn't like"
+        },
+        {
+          "idx": "zty_fb_sp9Slxit",
+          "answer": "am playing"
+        },
+        {
+          "idx": "zty_fb_iHeHzPGU",
+          "answer": "hates"
+        },
+        {
+          "idx": "zty_fb_i2zAOV5e",
+          "answer": "is fixing"
+        }
+      ],
+      "hash": "c19545de"
+    },
+    "60869": {
+      "type": "choice_single",
+      "answer": "Sf6d403f",
+      "hash": "24383755"
+    },
+    "60870": {
+      "type": "choice_single",
+      "answer": "owi1T1hT",
+      "hash": "b1df35ea"
+    },
+    "60871": {
+      "type": "choice_single",
+      "answer": "oBdGTbuN",
+      "hash": "dc189bd7"
+    },
+    "60881": {
+      "type": "choice_single",
+      "answer": "7bftc3A6",
+      "hash": "6364a5e4"
+    },
+    "60882": {
+      "type": "choice_single",
+      "answer": "MWgDhWxt",
+      "hash": "de45d115"
+    },
+    "60883": {
+      "type": "choice_single",
+      "answer": "e8lgKtbL",
+      "hash": "23806b18"
+    },
+    "60884": {
+      "type": "choice_single",
+      "answer": "KOSmJ0B5",
+      "hash": "0a1f2317"
+    },
+    "60885": {
+      "type": "choice_single",
+      "answer": "vT40LT3E",
+      "hash": "94a072a6"
+    },
+    "60886": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_cQIC2rpm",
+          "answer": "famous"
+        },
+        {
+          "idx": "zty_fb_6sWCK2df",
+          "answer": "named"
+        },
+        {
+          "idx": "zty_fb_CwUtTqkj",
+          "answer": "According to"
+        },
+        {
+          "idx": "zty_fb_Ktezgr3Y",
+          "answer": "264"
+        },
+        {
+          "idx": "zty_fb_9y63EHnU",
+          "answer": "3.2"
+        },
+        {
+          "idx": "zty_fb_KT2Y9gK4",
+          "answer": "watched"
+        },
+        {
+          "idx": "zty_fb_2tw8ygux",
+          "answer": "on television"
+        },
+        {
+          "idx": "zty_fb_tjpHpPf1",
+          "answer": "half the people"
+        },
+        {
+          "idx": "zty_fb_At2CFWXn",
+          "answer": "anyone"
+        },
+        {
+          "idx": "zty_fb_pCz6L7aE",
+          "answer": "anywhere"
+        },
+        {
+          "idx": "zty_fb_2Adf3gCK",
+          "answer": "on the beach"
+        },
+        {
+          "idx": "zty_fb_CXbzw2lA",
+          "answer": "in your backyard"
+        },
+        {
+          "idx": "zty_fb_9N2vfXhH",
+          "answer": "in a stadium"
+        },
+        {
+          "idx": "zty_fb_eogQe0FM",
+          "answer": "unlike"
+        },
+        {
+          "idx": "zty_fb_q2whvvUe",
+          "answer": "special equipment"
+        },
+        {
+          "idx": "zty_fb_YTs7lD0h",
+          "answer": "special shoes"
+        }
+      ],
+      "hash": "46a42f4d"
+    },
+    "60887": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_qTk6OXBA",
+          "answer": "famous soccer player"
+        },
+        {
+          "idx": "zty_fb_r5QwMhGY",
+          "answer": "264 million people"
+        },
+        {
+          "idx": "zty_fb_IZvl1Oj0",
+          "answer": "on the beach"
+        },
+        {
+          "idx": "zty_fb_yToU4bXK",
+          "answer": "in your backyard"
+        },
+        {
+          "idx": "zty_fb_1pS2GyFp",
+          "answer": "in a stadium"
+        },
+        {
+          "idx": "zty_fb_a1wikLki",
+          "answer": "a ball"
+        },
+        {
+          "idx": "zty_fb_kank1aZB",
+          "answer": "special equipment"
+        },
+        {
+          "idx": "zty_fb_A1SXF0ty",
+          "answer": "special shoes"
+        }
+      ],
+      "hash": "38aab9da"
+    },
+    "60888": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_0FZvvej8",
+          "answer": "People love soccer because anyone can play it, including women, men, children, and even monks."
+        },
+        {
+          "idx": "zty_fb_SUIeA8so",
+          "answer": "People love soccer because they can play it anywhere—on the beach, in a backyard, or in a stadium."
+        },
+        {
+          "idx": "zty_fb_7DsvRQNp",
+          "answer": "People love soccer because it doesn't require special equipment"
+        }
+      ],
+      "hash": "5dc08c7c"
+    },
+    "60926": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "BmTGSUCX",
+          "answer": [
+            "F9prheAz"
+          ]
+        },
+        {
+          "idx": "uLUW4SBG",
+          "answer": [
+            "S0fNaOQN"
+          ]
+        },
+        {
+          "idx": "RODvifQY",
+          "answer": [
+            "EkFsFJkV"
+          ]
+        }
+      ],
+      "hash": "dabb9379"
+    },
+    "60927": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_uzNybAvZ",
+          "answer": "winner"
+        },
+        {
+          "idx": "zty_fb_bSTJrt7N",
+          "answer": "spectators"
+        },
+        {
+          "idx": "zty_fb_whHQ578q",
+          "answer": "accident"
+        },
+        {
+          "idx": "zty_fb_iu8gl1J9",
+          "answer": "competitors"
+        },
+        {
+          "idx": "zty_fb_sKvuPk2V",
+          "answer": "injuries"
+        },
+        {
+          "idx": "zty_fb_JbXKfqNM",
+          "answer": "fame"
+        }
+      ],
+      "hash": "ea7bf07e"
+    },
+    "60929": {
+      "type": "choice_single",
+      "answer": "5E6Xxuzr",
+      "hash": "06721836"
+    },
+    "60930": {
+      "type": "choice_single",
+      "answer": "EOYGE1Rn",
+      "hash": "b07fad11"
+    },
+    "60931": {
+      "type": "choice_single",
+      "answer": "JQpIFyVx",
+      "hash": "918995b5"
+    },
+    "60932": {
+      "type": "choice_single",
+      "answer": "kxinp1pG",
+      "hash": "81436e71"
+    },
+    "60933": {
+      "type": "choice_single",
+      "answer": "FNkwy2FK",
+      "hash": "b32f5642"
+    },
+    "60934": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_hzvJcLdX",
+          "answer": "unusual"
+        },
+        {
+          "idx": "zty_fb_4bvETQgf",
+          "answer": "one of the most unusual"
+        },
+        {
+          "idx": "zty_fb_tpI3zjCr",
+          "answer": "started"
+        },
+        {
+          "idx": "zty_fb_P8knLmQi",
+          "answer": "at the top of"
+        },
+        {
+          "idx": "zty_fb_1Qs6Acks",
+          "answer": "pushes"
+        },
+        {
+          "idx": "zty_fb_nmqCBfnQ",
+          "answer": "down"
+        },
+        {
+          "idx": "zty_fb_O2lu2xb8",
+          "answer": "run after"
+        },
+        {
+          "idx": "zty_fb_OF7RglSW",
+          "answer": "rolls down"
+        },
+        {
+          "idx": "zty_fb_Ioq1SFAg",
+          "answer": "go pretty fast"
+        },
+        {
+          "idx": "zty_fb_360ntJxi",
+          "answer": "arrive at the bottom"
+        },
+        {
+          "idx": "zty_fb_2rTW85Px",
+          "answer": "prize"
+        },
+        {
+          "idx": "zty_fb_1rNzJHl1",
+          "answer": "get your balance back"
+        },
+        {
+          "idx": "zty_fb_tzQKzWn9",
+          "answer": "steeper"
+        },
+        {
+          "idx": "zty_fb_9s8WWtF8",
+          "answer": "run down"
+        }
+      ],
+      "hash": "31c72396"
+    },
+    "60941": {
+      "type": "choice_single",
+      "answer": "vpvexFid",
+      "hash": "48b0724f"
+    },
+    "60942": {
+      "type": "choice_single",
+      "answer": "pTX87j9v",
+      "hash": "08b2ad08"
+    },
+    "60943": {
+      "type": "choice_single",
+      "answer": "KI1Gab8V",
+      "hash": "dfedaabb"
+    },
+    "60944": {
+      "type": "choice_single",
+      "answer": "08XTQGxC",
+      "hash": "97f3f90a"
+    },
+    "60945": {
+      "type": "choice_single",
+      "answer": "5oWz1nTa",
+      "hash": "0f97748d"
+    },
+    "60947": {
+      "type": "choice_single",
+      "answer": "ow6V9D58",
+      "hash": "16e200ad"
+    },
+    "60948": {
+      "type": "choice_single",
+      "answer": "kphsu9JJ",
+      "hash": "ad307628"
+    },
+    "60949": {
+      "type": "choice_single",
+      "answer": "VYi9y3UY",
+      "hash": "88b9ee2f"
+    },
+    "60950": {
+      "type": "choice_single",
+      "answer": "LqEHeLQU",
+      "hash": "8ee1b874"
+    },
+    "60951": {
+      "type": "choice_single",
+      "answer": "2r2L2YEc",
+      "hash": "b031d1cf"
+    },
+    "60955": {
+      "type": "choice_single",
+      "answer": "3MmPWH0U",
+      "hash": "c1efec0a"
+    },
+    "60956": {
+      "type": "choice_single",
+      "answer": "auACsE0o",
+      "hash": "efedbe13"
+    },
+    "60957": {
+      "type": "choice_single",
+      "answer": "tJSxR7b2",
+      "hash": "14b95878"
+    },
+    "60958": {
+      "type": "choice_single",
+      "answer": "VMPpuEEb",
+      "hash": "d9c6e4d3"
+    },
+    "60959": {
+      "type": "choice_single",
+      "answer": "B0CrE36T",
+      "hash": "8456e542"
+    },
+    "60960": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_T3AD606T",
+          "answer": "playing basketball"
+        },
+        {
+          "idx": "zty_fb_3nDTnZ56",
+          "answer": "stay active"
+        },
+        {
+          "idx": "zty_fb_XP14wTfE",
+          "answer": "relieve stress"
+        },
+        {
+          "idx": "zty_fb_FRdQNXQS",
+          "answer": "practiced weekly"
+        },
+        {
+          "idx": "zty_fb_vgZxCKRt",
+          "answer": "improved our skills"
+        },
+        {
+          "idx": "zty_fb_29Qr7eck",
+          "answer": "built teamwork"
+        },
+        {
+          "idx": "zty_fb_mNhDN0Rw",
+          "answer": "fun"
+        },
+        {
+          "idx": "zty_fb_dFJxYzHj",
+          "answer": "energetic"
+        },
+        {
+          "idx": "zty_fb_Do0kkEkn",
+          "answer": "leadership"
+        },
+        {
+          "idx": "zty_fb_9mWD4Zf0",
+          "answer": "team projects"
+        },
+        {
+          "idx": "zty_fb_tJVm1TVA",
+          "answer": "colleagues"
+        },
+        {
+          "idx": "zty_fb_Fref4Rj2",
+          "answer": "coordinating"
+        },
+        {
+          "idx": "zty_fb_fk6IsKER",
+          "answer": "helping"
+        },
+        {
+          "idx": "zty_fb_Q3xbld6j",
+          "answer": "focusing on"
+        },
+        {
+          "idx": "zty_fb_mP2p5MHx",
+          "answer": "internship"
+        },
+        {
+          "idx": "zty_fb_0BfqqQ7S",
+          "answer": "training session"
+        },
+        {
+          "idx": "zty_fb_A03IOWj1",
+          "answer": "strengths"
+        },
+        {
+          "idx": "zty_fb_bniLTKXX",
+          "answer": "staying positive"
+        },
+        {
+          "idx": "zty_fb_bWnR49MX",
+          "answer": "adapting"
+        },
+        {
+          "idx": "zty_fb_hs3o6830",
+          "answer": "collaboratively"
+        }
+      ],
+      "hash": "674164fb"
+    },
+    "60962": {
+      "type": "choice_single",
+      "answer": "AQgMGm8d",
+      "hash": "cc25079e"
+    },
+    "60963": {
+      "type": "choice_single",
+      "answer": "qQTGJAtM",
+      "hash": "873c1683"
+    },
+    "60964": {
+      "type": "choice_single",
+      "answer": "JPLniuxe",
+      "hash": "3004aaf3"
+    },
+    "60965": {
+      "type": "choice_single",
+      "answer": "V8s2SOYR",
+      "hash": "2ac345d7"
+    },
+    "60966": {
+      "type": "essay_translate",
+      "answer": {
+        "answer": "在团队项目中，我与同事合作的方式和我在球场上一样——协调各方努力，互相帮助，并专注于共同目标。",
+        "annex": []
+      },
+      "hash": "d75dfc4a"
+    },
+    "60968": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_bA27dneF",
+          "answer": "symbolic"
+        },
+        {
+          "idx": "zty_fb_VR8XS4p0",
+          "answer": "sustainable"
+        },
+        {
+          "idx": "zty_fb_k3Z7kqYF",
+          "answer": "Sherpas"
+        },
+        {
+          "idx": "zty_fb_RrExrAFG",
+          "answer": "debriefing"
+        },
+        {
+          "idx": "zty_fb_yNQxodWw",
+          "answer": "aggressive"
+        },
+        {
+          "idx": "zty_fb_lBfBeB4q",
+          "answer": "humility"
+        }
+      ],
+      "hash": "b987b2a4"
+    },
+    "60970": {
+      "type": "choice_single",
+      "answer": "5gKNnfWp",
+      "hash": "b890055b"
+    },
+    "60971": {
+      "type": "choice_single",
+      "answer": "W0J4lhtb",
+      "hash": "5591b792"
+    },
+    "60972": {
+      "type": "choice_single",
+      "answer": "ZCofkawe",
+      "hash": "059e9414"
+    },
+    "60973": {
+      "type": "choice_single",
+      "answer": "wy9pbxrM",
+      "hash": "39b99ed1"
+    },
+    "60974": {
+      "type": "choice_single",
+      "answer": "gu4Jgfst",
+      "hash": "4b5303a9"
+    },
+    "60975": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_7o7Bfz3j",
+          "answer": "North Pole"
+        },
+        {
+          "idx": "zty_fb_RmVp4CkF",
+          "answer": "Himalayas"
+        },
+        {
+          "idx": "zty_fb_2Iodc165",
+          "answer": "Qomolangma"
+        },
+        {
+          "idx": "zty_fb_g5FqJT2P",
+          "answer": "Lake Imja"
+        },
+        {
+          "idx": "zty_fb_woCfCAo8",
+          "answer": "Bangladesh"
+        }
+      ],
+      "hash": "19e22a7f"
+    },
+    "60976": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "v9prIxPR",
+          "answer": "6Y65EXWT"
+        },
+        {
+          "idx": "5qf6HaGU",
+          "answer": "XxE20CM8"
+        },
+        {
+          "idx": "6lpmBeNw",
+          "answer": "sbuI2ypS"
+        },
+        {
+          "idx": "Fxt1c2OF",
+          "answer": "T0Y2m4EA"
+        }
+      ],
+      "hash": "6a50028f"
+    },
+    "60979": {
+      "type": "choice_single",
+      "answer": "2H8AbQyB",
+      "hash": "4ecc69fb"
+    },
+    "60980": {
+      "type": "choice_single",
+      "answer": "8AORicly",
+      "hash": "5523c862"
+    },
+    "60981": {
+      "type": "choice_single",
+      "answer": "DmA8EjJt",
+      "hash": "017d2fc0"
+    },
+    "60982": {
+      "type": "choice_single",
+      "answer": "gKSTKAyY",
+      "hash": "132b1199"
+    },
+    "60983": {
+      "type": "choice_single",
+      "answer": "GORl7YZK",
+      "hash": "ea224f2d"
+    },
+    "60985": {
+      "type": "choice_single",
+      "answer": "ObwwEFEx",
+      "hash": "704cde66"
+    },
+    "60986": {
+      "type": "choice_single",
+      "answer": "QgsA3c2I",
+      "hash": "33ff1398"
+    },
+    "60987": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_cpdyI9xl",
+          "answer": "hat"
+        },
+        {
+          "idx": "zty_fb_rX5LgwbS",
+          "answer": "blouse"
+        },
+        {
+          "idx": "zty_fb_NSztOdN4",
+          "answer": "shirt"
+        },
+        {
+          "idx": "zty_fb_UslDCpkd",
+          "answer": "T-shirt"
+        },
+        {
+          "idx": "zty_fb_8djVpVH3",
+          "answer": "coat"
+        },
+        {
+          "idx": "zty_fb_oKfmClKs",
+          "answer": "tie"
+        },
+        {
+          "idx": "zty_fb_SdgNIFQX",
+          "answer": "jeans"
+        },
+        {
+          "idx": "zty_fb_QDuOjcmJ",
+          "answer": "handbag"
+        },
+        {
+          "idx": "zty_fb_LoGbvxDW",
+          "answer": "suit"
+        },
+        {
+          "idx": "zty_fb_oFRvQHc3",
+          "answer": "jacket"
+        },
+        {
+          "idx": "zty_fb_Qs2Lbkyp",
+          "answer": "socks"
+        },
+        {
+          "idx": "zty_fb_jFaUjSxA",
+          "answer": "gloves"
+        },
+        {
+          "idx": "zty_fb_tlmVWQPp",
+          "answer": "skirt"
+        },
+        {
+          "idx": "zty_fb_0UlUaUSh",
+          "answer": "belt"
+        },
+        {
+          "idx": "zty_fb_sJNvOTSO",
+          "answer": "sneakers"
+        },
+        {
+          "idx": "zty_fb_h3RejSfj",
+          "answer": "shoes"
+        },
+        {
+          "idx": "zty_fb_RBvECbtW",
+          "answer": "pants"
+        }
+      ],
+      "hash": "dd5bca48"
+    },
+    "60988": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_EWWtsmwL",
+          "answer": "heavy"
+        },
+        {
+          "idx": "zty_fb_D91XYZ6P",
+          "answer": "handmade"
+        },
+        {
+          "idx": "zty_fb_Nr5cK1Ub",
+          "answer": "light"
+        },
+        {
+          "idx": "zty_fb_U1XEL0kU",
+          "answer": "poor-quality"
+        },
+        {
+          "idx": "zty_fb_XVkiTqF3",
+          "answer": "expensive"
+        },
+        {
+          "idx": "zty_fb_hBC6bv6P",
+          "answer": "formal"
+        },
+        {
+          "idx": "zty_fb_C21G7bUg",
+          "answer": "business"
+        },
+        {
+          "idx": "zty_fb_1XOJMojq",
+          "answer": "cheap"
+        },
+        {
+          "idx": "zty_fb_ifozl46a",
+          "answer": "casual"
+        }
+      ],
+      "hash": "727eb95f"
+    },
+    "60989": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "epMJVLEF",
+          "answer": [
+            "koRRYfIT"
+          ]
+        },
+        {
+          "idx": "HuRPqfP8",
+          "answer": [
+            "Uf25acBV"
+          ]
+        },
+        {
+          "idx": "rJed27E0",
+          "answer": [
+            "xl2boSPm"
+          ]
+        },
+        {
+          "idx": "krk5nCxU",
+          "answer": [
+            "iEDsmPhB"
+          ]
+        },
+        {
+          "idx": "k3AdaGGt",
+          "answer": [
+            "Kz3xAqMw"
+          ]
+        },
+        {
+          "idx": "lleWTR1U",
+          "answer": [
+            "IrWOZhev"
+          ]
+        }
+      ],
+      "hash": "d93a9ff6"
+    },
+    "60990": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_oCIm1RSB",
+          "answer": "warm"
+        },
+        {
+          "idx": "zty_fb_4985654O",
+          "answer": "outdated"
+        },
+        {
+          "idx": "zty_fb_Uog6YtF2",
+          "answer": "Handmade"
+        },
+        {
+          "idx": "zty_fb_8sc8b1VY",
+          "answer": "formal"
+        }
+      ],
+      "hash": "706d67f9"
+    },
+    "60991": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_UxkzEHzp",
+          "answer": "more expensive than"
+        },
+        {
+          "idx": "zty_fb_fvvBqYr4",
+          "answer": "worse than"
+        },
+        {
+          "idx": "zty_fb_od7ShbrB",
+          "answer": "more formal than"
+        },
+        {
+          "idx": "zty_fb_2BC7fjEQ",
+          "answer": "lighter than"
+        },
+        {
+          "idx": "zty_fb_XtqZvGZJ",
+          "answer": "prettier than"
+        }
+      ],
+      "hash": "3acbb803"
+    },
+    "60992": {
+      "type": "fill_dialog",
+      "answer": [
+        {
+          "idx": "zty_fb_7Bqh9gRe",
+          "answer": "more formal"
+        },
+        {
+          "idx": "zty_fb_XOvNuGH9",
+          "answer": "black ones"
+        },
+        {
+          "idx": "zty_fb_MnLtKsap",
+          "answer": "a little expensive"
+        },
+        {
+          "idx": "zty_fb_cisjAiAu",
+          "answer": "some cheaper ones"
+        },
+        {
+          "idx": "zty_fb_cEPEZFjM",
+          "answer": "in a smaller size"
+        },
+        {
+          "idx": "zty_fb_T5R8Hk6c",
+          "answer": "Perfect"
+        }
+      ],
+      "hash": "139714a0"
+    },
+    "61006": {
+      "type": "fill_image",
+      "answer": [
+        {
+          "idx": "oZ1BUUYj",
+          "answer": "2"
+        },
+        {
+          "idx": "wTKbhBdf",
+          "answer": "4"
+        },
+        {
+          "idx": "cRiuoWYj",
+          "answer": "1"
+        },
+        {
+          "idx": "S4J5chs8",
+          "answer": "3"
+        }
+      ],
+      "hash": "c532f919"
+    },
+    "61007": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "iGP5lGA9",
+          "answer": [
+            "INATQadZ"
+          ]
+        },
+        {
+          "idx": "S1ZFgIEL",
+          "answer": [
+            "4iv3J7Mh"
+          ]
+        },
+        {
+          "idx": "ix6LKqz8",
+          "answer": [
+            "WrI9JNTb"
+          ]
+        },
+        {
+          "idx": "FYSoxNbH",
+          "answer": [
+            "wAXVqHMf"
+          ]
+        },
+        {
+          "idx": "kRZLEpbO",
+          "answer": [
+            "EwUtEadQ"
+          ]
+        }
+      ],
+      "hash": "66098be2"
+    },
+    "61009": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_yu0b9cMP",
+          "answer": "help you"
+        },
+        {
+          "idx": "zty_fb_MMQQpOUt",
+          "answer": "looking for"
+        },
+        {
+          "idx": "zty_fb_OIpdY9Zs",
+          "answer": "What about"
+        },
+        {
+          "idx": "zty_fb_1hX16Pnb",
+          "answer": "more formal"
+        },
+        {
+          "idx": "zty_fb_WMQO9s26",
+          "answer": "take it"
+        },
+        {
+          "idx": "zty_fb_za5pX1tO",
+          "answer": "pay by cash"
+        },
+        {
+          "idx": "zty_fb_yUz4aqZy",
+          "answer": "credit card"
+        },
+        {
+          "idx": "zty_fb_hcr23YMj",
+          "answer": "Credit card"
+        }
+      ],
+      "hash": "51e7ab8a"
+    },
+    "61010": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_kbuqWZqI",
+          "answer": "Could I see"
+        },
+        {
+          "idx": "zty_fb_W4Zeo1Mh",
+          "answer": "in green"
+        },
+        {
+          "idx": "zty_fb_t5C1GLxJ",
+          "answer": "How much"
+        },
+        {
+          "idx": "zty_fb_7EmrZXCE",
+          "answer": "sale price"
+        }
+      ],
+      "hash": "b18f0ed7"
+    },
+    "61011": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "yn3zc4Ck",
+          "answer": "XV0Kv4kc"
+        },
+        {
+          "idx": "ymSL3qwZ",
+          "answer": "2jLdslEM"
+        },
+        {
+          "idx": "w5CXUUG3",
+          "answer": "2jLdslEM"
+        },
+        {
+          "idx": "oKBDMRsv",
+          "answer": "XV0Kv4kc"
+        },
+        {
+          "idx": "1totDGEI",
+          "answer": "XV0Kv4kc"
+        },
+        {
+          "idx": "XxHHpDyv",
+          "answer": "2jLdslEM"
+        }
+      ],
+      "hash": "d7900199"
+    },
+    "61019": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_Cf8givd6",
+          "answer": "analysis"
+        },
+        {
+          "idx": "zty_fb_T25fkdvY",
+          "answer": "fate"
+        },
+        {
+          "idx": "zty_fb_pIBcDXRH",
+          "answer": "navigation"
+        },
+        {
+          "idx": "zty_fb_noEIJWdS",
+          "answer": "mysterious"
+        },
+        {
+          "idx": "zty_fb_aGdbMh8S",
+          "answer": "await"
+        },
+        {
+          "idx": "zty_fb_7T6D7Zp8",
+          "answer": "mission"
+        },
+        {
+          "idx": "zty_fb_RGNVi4uS",
+          "answer": "infinitely"
+        },
+        {
+          "idx": "zty_fb_QMdQoRzx",
+          "answer": "ban"
+        }
+      ],
+      "hash": "f1714718"
+    },
+    "61022": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "jiKv1pd5",
+          "answer": "upvvU43y"
+        },
+        {
+          "idx": "Qat4ddEU",
+          "answer": "MXVle5fh"
+        },
+        {
+          "idx": "ANMkB0a4",
+          "answer": "upvvU43y"
+        },
+        {
+          "idx": "bHsh9saD",
+          "answer": "upvvU43y"
+        },
+        {
+          "idx": "IqWOqZBm",
+          "answer": "upvvU43y"
+        }
+      ],
+      "hash": "023c9223"
+    },
+    "61023": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_H4nvHlvm",
+          "answer": "the most expensive"
+        },
+        {
+          "idx": "zty_fb_DhuAPpJm",
+          "answer": "the warmest"
+        },
+        {
+          "idx": "zty_fb_XnTkg9qK",
+          "answer": "the best"
+        },
+        {
+          "idx": "zty_fb_2tQcIlZq",
+          "answer": "the most formal"
+        }
+      ],
+      "hash": "4070c0df"
+    },
+    "61024": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_74xj0HgQ",
+          "answer": "infinitely"
+        }
+      ],
+      "hash": "ecee72f3"
+    },
+    "61026": {
+      "type": "choice_single",
+      "answer": "BnVSSbpB",
+      "hash": "3d24bc04"
+    },
+    "61027": {
+      "type": "choice_single",
+      "answer": "z9e0juHv",
+      "hash": "ee51a2e1"
+    },
+    "61028": {
+      "type": "choice_single",
+      "answer": "6ezSX4ez",
+      "hash": "79a9e316"
+    },
+    "61029": {
+      "type": "choice_single",
+      "answer": "hnefpl4o",
+      "hash": "e7463a02"
+    },
+    "61030": {
+      "type": "choice_single",
+      "answer": "aDmN693W",
+      "hash": "9c6eb5c9"
+    },
+    "61031": {
+      "type": "fill_dialog",
+      "answer": [
+        {
+          "idx": "zty_fb_nAVd10tx",
+          "answer": "go with"
+        },
+        {
+          "idx": "zty_fb_e06Wgvoj",
+          "answer": "less formal"
+        },
+        {
+          "idx": "zty_fb_loRJDnFw",
+          "answer": "more casual"
+        },
+        {
+          "idx": "zty_fb_3HPI6fpx",
+          "answer": "try them on"
+        },
+        {
+          "idx": "zty_fb_LM5jYjTQ",
+          "answer": "What size"
+        },
+        {
+          "idx": "zty_fb_NiQdWs1n",
+          "answer": "wear"
+        },
+        {
+          "idx": "zty_fb_iVTx8OiM",
+          "answer": "a little tight"
+        },
+        {
+          "idx": "zty_fb_OR4k6BWs",
+          "answer": "a bigger size"
+        },
+        {
+          "idx": "zty_fb_hCvJPeBd",
+          "answer": "perfect"
+        },
+        {
+          "idx": "zty_fb_jU99O56P",
+          "answer": "less expensive"
+        },
+        {
+          "idx": "zty_fb_hHva2gbR",
+          "answer": "cheaper"
+        },
+        {
+          "idx": "zty_fb_GuuHbp9P",
+          "answer": "in blue"
+        },
+        {
+          "idx": "zty_fb_6rnrS1jc",
+          "answer": "on sale"
+        },
+        {
+          "idx": "zty_fb_209xzp7J",
+          "answer": "go with"
+        }
+      ],
+      "hash": "56636222"
+    },
+    "61046": {
+      "type": "choice_single",
+      "answer": "zuAFVY9q",
+      "hash": "d4034572"
+    },
+    "61047": {
+      "type": "choice_single",
+      "answer": "fZiqCp1S",
+      "hash": "65f0c53a"
+    },
+    "61048": {
+      "type": "choice_single",
+      "answer": "bhkVX2I1",
+      "hash": "d52d1381"
+    },
+    "61049": {
+      "type": "choice_single",
+      "answer": "NjabO8Ah",
+      "hash": "d11c6676"
+    },
+    "61050": {
+      "type": "choice_single",
+      "answer": "Dz4gEcrd",
+      "hash": "74fd881d"
+    },
+    "61051": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_wRGJJf0w",
+          "answer": "practical"
+        },
+        {
+          "idx": "zty_fb_VXbkrxwK",
+          "answer": "smooth"
+        },
+        {
+          "idx": "zty_fb_To9uIea7",
+          "answer": "most expensive"
+        },
+        {
+          "idx": "zty_fb_kdkOIbZy",
+          "answer": "ancient"
+        },
+        {
+          "idx": "zty_fb_BGkSuRMg",
+          "answer": "more expensive than"
+        },
+        {
+          "idx": "zty_fb_Gpy7lqgU",
+          "answer": "as well"
+        },
+        {
+          "idx": "zty_fb_RruigqyE",
+          "answer": "a thread of silk"
+        },
+        {
+          "idx": "zty_fb_VH8W801U",
+          "answer": "discover"
+        },
+        {
+          "idx": "zty_fb_y685oxF6",
+          "answer": "mysterious"
+        },
+        {
+          "idx": "zty_fb_S1PCJlGb",
+          "answer": "secret"
+        },
+        {
+          "idx": "zty_fb_qN6aUqpr",
+          "answer": "discovered"
+        },
+        {
+          "idx": "zty_fb_0XCiHUyb",
+          "answer": "producer"
+        },
+        {
+          "idx": "zty_fb_UgN68Ly7",
+          "answer": "advisor"
+        },
+        {
+          "idx": "zty_fb_HzbPToDx",
+          "answer": "ancient"
+        },
+        {
+          "idx": "zty_fb_ebBa8K5U",
+          "answer": "ancient"
+        },
+        {
+          "idx": "zty_fb_gpqkQPHa",
+          "answer": "tomb"
+        },
+        {
+          "idx": "zty_fb_BczDj1ja",
+          "answer": "more beautiful than"
+        },
+        {
+          "idx": "zty_fb_NIfSJAId",
+          "answer": "ancient"
+        },
+        {
+          "idx": "zty_fb_ZwujDJSL",
+          "answer": "modern"
+        },
+        {
+          "idx": "zty_fb_dvwnlmAK",
+          "answer": "for commerce"
+        },
+        {
+          "idx": "zty_fb_FMaSiAxg",
+          "answer": "leaves"
+        },
+        {
+          "idx": "zty_fb_4Y6sNPwo",
+          "answer": "prepare food"
+        },
+        {
+          "idx": "zty_fb_amRDZ5lz",
+          "answer": "expert"
+        },
+        {
+          "idx": "zty_fb_TltRU9SU",
+          "answer": "increase in weight"
+        },
+        {
+          "idx": "zty_fb_hbROoJd6",
+          "answer": "make a cocoon"
+        },
+        {
+          "idx": "zty_fb_wmn4WJ91",
+          "answer": "collect"
+        },
+        {
+          "idx": "zty_fb_aZj18zUf",
+          "answer": "soften"
+        },
+        {
+          "idx": "zty_fb_K8vW7sdi",
+          "answer": "pull"
+        },
+        {
+          "idx": "zty_fb_r5YK3DsU",
+          "answer": "spin"
+        },
+        {
+          "idx": "zty_fb_UwWgQaQw",
+          "answer": "silk thread"
+        },
+        {
+          "idx": "zty_fb_u3ndhUtL",
+          "answer": "weave the thread into cloth"
+        },
+        {
+          "idx": "zty_fb_OVQQc5vI",
+          "answer": "worth"
+        }
+      ],
+      "hash": "4d03c688"
+    },
+    "61052": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_g0q141US",
+          "answer": "cool"
+        },
+        {
+          "idx": "zty_fb_C1OnbxcV",
+          "answer": "warm"
+        },
+        {
+          "idx": "zty_fb_9hA4S20Z",
+          "answer": "from the heart"
+        },
+        {
+          "idx": "zty_fb_XhUdEvXB",
+          "answer": "for commerce"
+        },
+        {
+          "idx": "zty_fb_ctGsDesk",
+          "answer": "28 days"
+        },
+        {
+          "idx": "zty_fb_EDEvoqb4",
+          "answer": "10,000 times"
+        },
+        {
+          "idx": "zty_fb_o36sBc3M",
+          "answer": "collect the cocoons"
+        },
+        {
+          "idx": "zty_fb_bhJaGE81",
+          "answer": "kill the silkworms"
+        }
+      ],
+      "hash": "ff99c536"
+    },
+    "61053": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_cOFBwoX5",
+          "answer": "target"
+        },
+        {
+          "idx": "zty_fb_8kJJlvsg",
+          "answer": "involve"
+        },
+        {
+          "idx": "zty_fb_wjbLCaIJ",
+          "answer": "enormously"
+        },
+        {
+          "idx": "zty_fb_NYMZuMXG",
+          "answer": "devil"
+        },
+        {
+          "idx": "zty_fb_8EORZPvh",
+          "answer": "advertising"
+        }
+      ],
+      "hash": "2c6b6ea8"
+    },
+    "61055": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "1fg3hdeA",
+          "answer": [
+            "YjEiQfbo"
+          ]
+        },
+        {
+          "idx": "AlWWJmtX",
+          "answer": [
+            "vd9t3nzU"
+          ]
+        },
+        {
+          "idx": "EGNwlq3X",
+          "answer": [
+            "CTA7a9FV"
+          ]
+        },
+        {
+          "idx": "MInKMXdY",
+          "answer": [
+            "OvctWqim"
+          ]
+        },
+        {
+          "idx": "6oVNL2Q8",
+          "answer": [
+            "u2aS6JKe"
+          ]
+        }
+      ],
+      "hash": "e38c92f3"
+    },
+    "61057": {
+      "type": "choice_single",
+      "answer": "x1SzVo0Z",
+      "hash": "97688467"
+    },
+    "61058": {
+      "type": "choice_single",
+      "answer": "nfp1bmyH",
+      "hash": "d734dc9a"
+    },
+    "61059": {
+      "type": "choice_single",
+      "answer": "n5BvZQQy",
+      "hash": "781dd7c5"
+    },
+    "61060": {
+      "type": "choice_single",
+      "answer": "T5sqPGE7",
+      "hash": "6ad447f9"
+    },
+    "61061": {
+      "type": "choice_single",
+      "answer": "MkLK2t3o",
+      "hash": "a91f69f7"
+    },
+    "61063": {
+      "type": "choice_single",
+      "answer": "1Rg043Xa",
+      "hash": "a1d61c96"
+    },
+    "61064": {
+      "type": "choice_single",
+      "answer": "hsGHv3oK",
+      "hash": "caa61342"
+    },
+    "61065": {
+      "type": "choice_single",
+      "answer": "9BWrdqs0",
+      "hash": "ba7211f5"
+    },
+    "61066": {
+      "type": "choice_single",
+      "answer": "bSaeEQ5I",
+      "hash": "5d374659"
+    },
+    "61067": {
+      "type": "choice_single",
+      "answer": "zKYPfaO1",
+      "hash": "b1865807"
+    },
+    "61068": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_lb2OInU7",
+          "answer": "ancient"
+        },
+        {
+          "idx": "zty_fb_3jsmTcGK",
+          "answer": "evolution"
+        },
+        {
+          "idx": "zty_fb_TfKPCaZT",
+          "answer": "invent"
+        },
+        {
+          "idx": "zty_fb_6phykLw7",
+          "answer": "create"
+        },
+        {
+          "idx": "zty_fb_Fh3d409P",
+          "answer": "looms"
+        },
+        {
+          "idx": "zty_fb_oKgmNzDq",
+          "answer": "threw away"
+        },
+        {
+          "idx": "zty_fb_qaFW4SVW",
+          "answer": "threads"
+        },
+        {
+          "idx": "zty_fb_2HjLqrzN",
+          "answer": "direction"
+        },
+        {
+          "idx": "zty_fb_hRR286LQ",
+          "answer": "antique"
+        },
+        {
+          "idx": "zty_fb_5RlP6NIF",
+          "answer": "stronger"
+        },
+        {
+          "idx": "zty_fb_BaWu1Whv",
+          "answer": "beautiful"
+        }
+      ],
+      "hash": "f88d9114"
+    },
+    "61073": {
+      "type": "choice_single",
+      "answer": "9bkPYJ8d",
+      "hash": "bb76f582"
+    },
+    "61074": {
+      "type": "choice_single",
+      "answer": "wVzK2whg",
+      "hash": "fbfaec1f"
+    },
+    "61075": {
+      "type": "choice_single",
+      "answer": "qBJEWIMB",
+      "hash": "47af2bcf"
+    },
+    "61076": {
+      "type": "choice_single",
+      "answer": "iD14XQLJ",
+      "hash": "eb11bc97"
+    },
+    "61077": {
+      "type": "choice_single",
+      "answer": "43LZ8BV5",
+      "hash": "b7903e43"
+    },
+    "61079": {
+      "type": "choice_single",
+      "answer": "wxHg6zew",
+      "hash": "ef5adcdf"
+    },
+    "61080": {
+      "type": "choice_single",
+      "answer": "n9DmvAoe",
+      "hash": "808afab8"
+    },
+    "61081": {
+      "type": "choice_single",
+      "answer": "eHuAnExX",
+      "hash": "e3371bd8"
+    },
+    "61082": {
+      "type": "choice_single",
+      "answer": "Mn0T8L98",
+      "hash": "5e0dcbe8"
+    },
+    "61083": {
+      "type": "choice_single",
+      "answer": "AII2EsgP",
+      "hash": "2ee84a38"
+    },
+    "61087": {
+      "type": "choice_single",
+      "answer": "VI1UPaAp",
+      "hash": "d5d1b6ae"
+    },
+    "61088": {
+      "type": "choice_single",
+      "answer": "1lnT9lQS",
+      "hash": "2370172e"
+    },
+    "61089": {
+      "type": "choice_single",
+      "answer": "X968iYGA",
+      "hash": "a83b3ac2"
+    },
+    "61090": {
+      "type": "choice_single",
+      "answer": "zwqXRInI",
+      "hash": "b1f10552"
+    },
+    "61091": {
+      "type": "choice_single",
+      "answer": "0F9qTaxr",
+      "hash": "cc055bc6"
+    },
+    "61092": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_fwLHyTBj",
+          "answer": "intern"
+        },
+        {
+          "idx": "zty_fb_48ocWFKu",
+          "answer": "enterprise"
+        },
+        {
+          "idx": "zty_fb_HPZ752hp",
+          "answer": "administrative assistant"
+        },
+        {
+          "idx": "zty_fb_5u0Pzr7G",
+          "answer": "organizing meetings"
+        },
+        {
+          "idx": "zty_fb_USnisUoc",
+          "answer": "keeping files"
+        },
+        {
+          "idx": "zty_fb_esWSytXz",
+          "answer": "greeting clients"
+        },
+        {
+          "idx": "zty_fb_vOSC6Pob",
+          "answer": "office skills"
+        },
+        {
+          "idx": "zty_fb_G3nbpcq7",
+          "answer": "communication"
+        },
+        {
+          "idx": "zty_fb_vqY1VdAJ",
+          "answer": "backgrounds"
+        },
+        {
+          "idx": "zty_fb_yTJskTZs",
+          "answer": "dressing professionally"
+        },
+        {
+          "idx": "zty_fb_utNOJvag",
+          "answer": "first impression"
+        },
+        {
+          "idx": "zty_fb_LZRth0xf",
+          "answer": "confident"
+        },
+        {
+          "idx": "zty_fb_qe8PJxAX",
+          "answer": "neat appearance"
+        },
+        {
+          "idx": "zty_fb_MUXl7Lg5",
+          "answer": "show respect"
+        },
+        {
+          "idx": "zty_fb_41NI6FE6",
+          "answer": "interact with"
+        }
+      ],
+      "hash": "a98850b5"
+    },
+    "61094": {
+      "type": "choice_single",
+      "answer": "yR3wepoA",
+      "hash": "b36dfe83"
+    },
+    "61095": {
+      "type": "choice_single",
+      "answer": "oqyyUb6O",
+      "hash": "c4b49a2b"
+    },
+    "61096": {
+      "type": "choice_single",
+      "answer": "ahTeE0NB",
+      "hash": "a9c18db3"
+    },
+    "61097": {
+      "type": "choice_single",
+      "answer": "emHACDpL",
+      "hash": "87fbafab"
+    },
+    "61098": {
+      "type": "essay_translate",
+      "answer": {
+        "answer": "我们会根据当天的会议安排，选择穿商务正装或商务休闲装。这有助于在办公室营造一种尊重和专业的氛围。",
+        "annex": []
+      },
+      "hash": "a272942c"
+    },
+    "61108": {
+      "type": "choice_single",
+      "answer": "RMPtlzfh",
+      "hash": "19784453"
+    },
+    "61109": {
+      "type": "choice_single",
+      "answer": "Adhwxg5d",
+      "hash": "b2f78478"
+    },
+    "61111": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_diJxlsbq",
+          "answer": "expert"
+        },
+        {
+          "idx": "zty_fb_qovsNBK1",
+          "answer": "hallway"
+        },
+        {
+          "idx": "zty_fb_0tyGzmPV",
+          "answer": "alter"
+        },
+        {
+          "idx": "zty_fb_jgGYPohm",
+          "answer": "echo"
+        },
+        {
+          "idx": "zty_fb_eQDED7A2",
+          "answer": "infinitely"
+        },
+        {
+          "idx": "zty_fb_tI86lY7Q",
+          "answer": "pose"
+        }
+      ],
+      "hash": "222bf036"
+    },
+    "61112": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_bSlaDZGl",
+          "answer": "any"
+        },
+        {
+          "idx": "zty_fb_UvJUZpE2",
+          "answer": "some"
+        },
+        {
+          "idx": "zty_fb_dzdOhe2F",
+          "answer": "any"
+        },
+        {
+          "idx": "zty_fb_aDeSU4be",
+          "answer": "some"
+        },
+        {
+          "idx": "zty_fb_657QKPm5",
+          "answer": "any"
+        },
+        {
+          "idx": "zty_fb_y4qXd6pc",
+          "answer": "some"
+        }
+      ],
+      "hash": "f0a542c3"
+    },
+    "61113": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_41QjfmVU",
+          "answer": "any"
+        },
+        {
+          "idx": "zty_fb_VJCYobsB",
+          "answer": "any"
+        },
+        {
+          "idx": "zty_fb_rgGXSsiB",
+          "answer": "any"
+        },
+        {
+          "idx": "zty_fb_LU7Dqu5x",
+          "answer": "some"
+        },
+        {
+          "idx": "zty_fb_cTHy9PaE",
+          "answer": "some"
+        },
+        {
+          "idx": "zty_fb_wHT6XS0e",
+          "answer": "some"
+        },
+        {
+          "idx": "zty_fb_IXycdKNL",
+          "answer": "some"
+        }
+      ],
+      "hash": "b1a4bf71"
+    },
+    "61114": {
+      "type": "fill_dialog",
+      "answer": [
+        {
+          "idx": "zty_fb_iMziO3B5",
+          "answer": "Spanish"
+        },
+        {
+          "idx": "zty_fb_5VdU2NLI",
+          "answer": "some olive oil"
+        },
+        {
+          "idx": "zty_fb_FTjk1Y7v",
+          "answer": "any olive oil"
+        },
+        {
+          "idx": "zty_fb_mXY0ifq8",
+          "answer": "some corn oil"
+        },
+        {
+          "idx": "zty_fb_IId0J3s6",
+          "answer": "some potatoes"
+        },
+        {
+          "idx": "zty_fb_razC1Ou2",
+          "answer": "a red pepper"
+        },
+        {
+          "idx": "zty_fb_Zj9MNzPg",
+          "answer": "a red pepper"
+        },
+        {
+          "idx": "zty_fb_NAFp0IiB",
+          "answer": "a green pepper"
+        },
+        {
+          "idx": "zty_fb_iZq2i6JB",
+          "answer": "Four eggs"
+        }
+      ],
+      "hash": "0dc5a312"
+    },
+    "61120": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_amjM2m40",
+          "answer": "iced tea"
+        },
+        {
+          "idx": "zty_fb_hUSLgzni",
+          "answer": "filet mignon"
+        },
+        {
+          "idx": "zty_fb_GgwoD2UX",
+          "answer": "mineral water"
+        },
+        {
+          "idx": "zty_fb_Xsy039jU",
+          "answer": "chicken"
+        }
+      ],
+      "hash": "a5da925c"
+    },
+    "61123": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "iLGaDBF6",
+          "answer": "Y3Zrtka6"
+        },
+        {
+          "idx": "pbGPs87l",
+          "answer": "tLEX3oyw"
+        },
+        {
+          "idx": "iLrAMbvC",
+          "answer": "tLEX3oyw"
+        },
+        {
+          "idx": "eYv5i7EX",
+          "answer": "Y3Zrtka6"
+        },
+        {
+          "idx": "LR0lFMP9",
+          "answer": "Y3Zrtka6"
+        }
+      ],
+      "hash": "f889a73a"
+    },
+    "61127": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "PHj8FeMA",
+          "answer": "ISDHU9i4"
+        },
+        {
+          "idx": "XQNATTy7",
+          "answer": "j6cybi1t"
+        },
+        {
+          "idx": "By1zrVgl",
+          "answer": "rxQR3Da8"
+        },
+        {
+          "idx": "zYBRaWhi",
+          "answer": "exFsADO0"
+        },
+        {
+          "idx": "ohIjR9DP",
+          "answer": "l8d4mbsY"
+        },
+        {
+          "idx": "Zd58bKeZ",
+          "answer": "BbdI5ROy"
+        },
+        {
+          "idx": "KbvMqVlc",
+          "answer": "fzzJmb5U"
+        },
+        {
+          "idx": "kdsGDrdl",
+          "answer": "f2grA2sb"
+        }
+      ],
+      "hash": "7f340c29"
+    },
+    "61129": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_bHmXiXDC",
+          "answer": "looks"
+        },
+        {
+          "idx": "zty_fb_JnyEUvK8",
+          "answer": "sounds"
+        },
+        {
+          "idx": "zty_fb_vdN7krwS",
+          "answer": "smells"
+        },
+        {
+          "idx": "zty_fb_gIVqZhGe",
+          "answer": "looks"
+        },
+        {
+          "idx": "zty_fb_aB0HVXgB",
+          "answer": "taste"
+        },
+        {
+          "idx": "zty_fb_Xa2qhDpu",
+          "answer": "feels"
+        }
+      ],
+      "hash": "edbc1691"
+    },
+    "61132": {
+      "type": "choice_single",
+      "answer": "uZFYkYVK",
+      "hash": "7807a8dd"
+    },
+    "61133": {
+      "type": "choice_single",
+      "answer": "ksL8RX9z",
+      "hash": "d6bde769"
+    },
+    "61134": {
+      "type": "choice_single",
+      "answer": "An2xG5ok",
+      "hash": "f1641bd9"
+    },
+    "61139": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "LCXrv3Fu",
+          "answer": "SRqTpA0V"
+        },
+        {
+          "idx": "7NwtM4Tx",
+          "answer": "SRqTpA0V"
+        },
+        {
+          "idx": "t32FmDb0",
+          "answer": "SRqTpA0V"
+        },
+        {
+          "idx": "35W0UfJX",
+          "answer": "SRqTpA0V"
+        },
+        {
+          "idx": "t6MAN3l6",
+          "answer": "qyX3dJGG"
+        }
+      ],
+      "hash": "186e1bbc"
+    },
+    "61140": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_bNAVxWjV",
+          "answer": "expensive"
+        },
+        {
+          "idx": "zty_fb_mp35vaBK",
+          "answer": "menu"
+        },
+        {
+          "idx": "zty_fb_bzTkN8gm",
+          "answer": "can't believe my eyes"
+        },
+        {
+          "idx": "zty_fb_cAEIoIK1",
+          "answer": "expensive"
+        },
+        {
+          "idx": "zty_fb_Tq1qdr1G",
+          "answer": "eating insects"
+        },
+        {
+          "idx": "zty_fb_NjcdjTSV",
+          "answer": "luxury"
+        },
+        {
+          "idx": "zty_fb_2mAotITK",
+          "answer": "an everyday diet"
+        },
+        {
+          "idx": "zty_fb_GinOHLOO",
+          "answer": "sell"
+        },
+        {
+          "idx": "zty_fb_3D9yaiEs",
+          "answer": "theaters"
+        },
+        {
+          "idx": "zty_fb_sKp8oTQ8",
+          "answer": "roasted ants"
+        },
+        {
+          "idx": "zty_fb_eSXUYPbA",
+          "answer": "instead of"
+        },
+        {
+          "idx": "zty_fb_9xAu6Tye",
+          "answer": "eating insects"
+        },
+        {
+          "idx": "zty_fb_7P3CJKa9",
+          "answer": "estimated"
+        },
+        {
+          "idx": "zty_fb_JyoruXXH",
+          "answer": "average"
+        },
+        {
+          "idx": "zty_fb_IZUeenuz",
+          "answer": "up to"
+        },
+        {
+          "idx": "zty_fb_Z5zlH8wO",
+          "answer": "contain"
+        },
+        {
+          "idx": "zty_fb_fqpoWr1U",
+          "answer": "insect bits"
+        },
+        {
+          "idx": "zty_fb_koefpsAM",
+          "answer": "eating insects"
+        },
+        {
+          "idx": "zty_fb_dpZEHmAg",
+          "answer": "order"
+        },
+        {
+          "idx": "zty_fb_4XFThcQX",
+          "answer": "taste good"
+        }
+      ],
+      "hash": "68b8c279"
+    },
+    "61141": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_80SMbtUS",
+          "answer": "$5"
+        },
+        {
+          "idx": "zty_fb_m20q2IjW",
+          "answer": "luxury"
+        },
+        {
+          "idx": "zty_fb_SEQSpsb5",
+          "answer": "an everyday diet"
+        },
+        {
+          "idx": "zty_fb_I2UXxJE7",
+          "answer": "roasted ants"
+        },
+        {
+          "idx": "zty_fb_S57ssOLC",
+          "answer": "30 insect bits"
+        },
+        {
+          "idx": "zty_fb_zH75ySnx",
+          "answer": "the chocolate-covered crickets"
+        }
+      ],
+      "hash": "bb830c42"
+    },
+    "61148": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_J6FgBcKP",
+          "answer": "prosperous"
+        },
+        {
+          "idx": "zty_fb_Dx1anBDs",
+          "answer": "factor"
+        },
+        {
+          "idx": "zty_fb_yYFYIM7i",
+          "answer": "mysterious"
+        }
+      ],
+      "hash": "1db90409"
+    },
+    "61154": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "q9SLaR5m",
+          "answer": "PHJaSBXC"
+        },
+        {
+          "idx": "HTGXDtpe",
+          "answer": "90jddCCw"
+        },
+        {
+          "idx": "BrVp3NlK",
+          "answer": "qhI4ZgfL"
+        },
+        {
+          "idx": "q2kBvQQ2",
+          "answer": "t4FlLTFw"
+        },
+        {
+          "idx": "MBhQlJCp",
+          "answer": "q69yQ4IG"
+        },
+        {
+          "idx": "bJ1RaDFE",
+          "answer": "cnmykqen"
+        }
+      ],
+      "hash": "ba5e6a6b"
+    },
+    "61155": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "YG2C4xAy",
+          "answer": "rC4HLdRY"
+        },
+        {
+          "idx": "ROKCGo92",
+          "answer": "eRL6c9Fr"
+        },
+        {
+          "idx": "ZS8OY6Pc",
+          "answer": "rC4HLdRY"
+        },
+        {
+          "idx": "HxLgIcVn",
+          "answer": "eRL6c9Fr"
+        },
+        {
+          "idx": "iQmPcJGo",
+          "answer": "eRL6c9Fr"
+        }
+      ],
+      "hash": "05a4bc60"
+    },
+    "61156": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_NpeXIBkr",
+          "answer": "Seafood Market"
+        },
+        {
+          "idx": "zty_fb_31AHTXVE",
+          "answer": "the most dangerous"
+        },
+        {
+          "idx": "zty_fb_RQltPLnw",
+          "answer": "poisonous"
+        },
+        {
+          "idx": "zty_fb_XmeitpR2",
+          "answer": "more than 80 menus"
+        },
+        {
+          "idx": "zty_fb_ynT3Ckyi",
+          "answer": "try"
+        },
+        {
+          "idx": "zty_fb_nWguTVsa",
+          "answer": "120 years old"
+        },
+        {
+          "idx": "zty_fb_4GNZRi7Z",
+          "answer": "prepares"
+        },
+        {
+          "idx": "zty_fb_kd4q6JdR",
+          "answer": "carefully"
+        }
+      ],
+      "hash": "5610fc44"
+    },
+    "61161": {
+      "type": "choice_single",
+      "answer": "h5OaEp3N",
+      "hash": "3af6b3d7"
+    },
+    "61162": {
+      "type": "choice_single",
+      "answer": "w7s0f287",
+      "hash": "8bc292af"
+    },
+    "61163": {
+      "type": "choice_single",
+      "answer": "erLHst0F",
+      "hash": "816b83d2"
+    },
+    "61164": {
+      "type": "choice_single",
+      "answer": "yWlAwgVQ",
+      "hash": "aa77fb96"
+    },
+    "61165": {
+      "type": "choice_single",
+      "answer": "kdr66VOY",
+      "hash": "982c0c3a"
+    },
+    "61167": {
+      "type": "choice_single",
+      "answer": "Llc7JYBd",
+      "hash": "fc623f1c"
+    },
+    "61168": {
+      "type": "choice_single",
+      "answer": "IJqZFOtF",
+      "hash": "d5738629"
+    },
+    "61169": {
+      "type": "choice_single",
+      "answer": "SrVMd4Ee",
+      "hash": "cae08d2b"
+    },
+    "61170": {
+      "type": "choice_single",
+      "answer": "G6JhhWGg",
+      "hash": "275d0e25"
+    },
+    "61171": {
+      "type": "choice_single",
+      "answer": "FedYM2M8",
+      "hash": "52830056"
+    },
+    "61178": {
+      "type": "choice_single",
+      "answer": "hzbxquJs",
+      "hash": "efdbef0c"
+    },
+    "61179": {
+      "type": "choice_single",
+      "answer": "v9bcmW2k",
+      "hash": "84474993"
+    },
+    "61180": {
+      "type": "choice_single",
+      "answer": "CjmCmmmY",
+      "hash": "148f53a3"
+    },
+    "61181": {
+      "type": "choice_single",
+      "answer": "qd45uKgy",
+      "hash": "09f31886"
+    },
+    "61182": {
+      "type": "choice_single",
+      "answer": "szQ3zNhp",
+      "hash": "93930c7d"
+    },
+    "61187": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_OzRtYBLy",
+          "answer": "anniversary celebration"
+        },
+        {
+          "idx": "zty_fb_qUlnanHi",
+          "answer": "finalize"
+        },
+        {
+          "idx": "zty_fb_yJLmDHKX",
+          "answer": "showcase"
+        },
+        {
+          "idx": "zty_fb_eBJgOHE4",
+          "answer": "promote"
+        },
+        {
+          "idx": "zty_fb_ja5C3YgS",
+          "answer": "strengthen"
+        },
+        {
+          "idx": "zty_fb_uZE1W4ZL",
+          "answer": "5,000 dollars"
+        },
+        {
+          "idx": "zty_fb_GncOeE1k",
+          "answer": "team-building activities"
+        },
+        {
+          "idx": "zty_fb_nnbi0ABX",
+          "answer": "decorations"
+        },
+        {
+          "idx": "zty_fb_BSpRwDGG",
+          "answer": "a buffet"
+        },
+        {
+          "idx": "zty_fb_wwQ9sUah",
+          "answer": "dessert"
+        },
+        {
+          "idx": "zty_fb_ZyJH9EXY",
+          "answer": "confirm"
+        },
+        {
+          "idx": "zty_fb_64Rlklou",
+          "answer": "permits"
+        }
+      ],
+      "hash": "aa623c7f"
+    },
+    "61195": {
+      "type": "choice_single",
+      "answer": "rVlOM2st",
+      "hash": "b05ae683"
+    },
+    "61196": {
+      "type": "choice_single",
+      "answer": "tlWI9lVa",
+      "hash": "409760f8"
+    },
+    "61197": {
+      "type": "choice_single",
+      "answer": "zwiygTgB",
+      "hash": "5fd333f3"
+    },
+    "61198": {
+      "type": "choice_single",
+      "answer": "WtjrXbzN",
+      "hash": "62c1e156"
+    },
+    "61200": {
+      "type": "essay_translate",
+      "answer": {
+        "answer": "将举办诸如茶道和产品演示之类的文化活动。这是一个考虑周全的计划。午餐安排当地特色菜肴的自助餐，以展示广州美食，其中包括素食和无麸质菜品。设置甜品站和咖啡吧，让大家保持精神饱满。",
+        "annex": []
+      },
+      "hash": "16a8106f"
+    },
+    "61211": {
+      "type": "matching_onetomanydrag",
+      "answer": [
+        {
+          "idx": "Ew9d5SnQ",
+          "answer": [
+            "J1qohv3s",
+            "Be1pzNV5",
+            "AqZrUUzz",
+            "tJIvaxwD",
+            "dJ2yzSE7"
+          ]
+        },
+        {
+          "idx": "JHZCNaps",
+          "answer": [
+            "aEes30HK",
+            "5urMZzU9",
+            "lTSje8tA",
+            "EfzClEGq",
+            "rLWlxcr6"
+          ]
+        }
+      ],
+      "hash": "7c1e87ad"
+    },
+    "61214": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "z49AE4wP",
+          "answer": "YgjpcI6j"
+        },
+        {
+          "idx": "MW3yFi3v",
+          "answer": "YgjpcI6j"
+        },
+        {
+          "idx": "1zl1NG4p",
+          "answer": "jgYZqwzp"
+        },
+        {
+          "idx": "XaoCVhKS",
+          "answer": "jgYZqwzp"
+        },
+        {
+          "idx": "9td4ngCC",
+          "answer": "jgYZqwzp"
+        },
+        {
+          "idx": "4zfiH7CP",
+          "answer": "YgjpcI6j"
+        },
+        {
+          "idx": "J8NMqAQo",
+          "answer": "jgYZqwzp"
+        },
+        {
+          "idx": "4IxYVtif",
+          "answer": "jgYZqwzp"
+        },
+        {
+          "idx": "MKTvBtG3",
+          "answer": "jgYZqwzp"
+        },
+        {
+          "idx": "q4VerquB",
+          "answer": "YgjpcI6j"
+        },
+        {
+          "idx": "AlEzNkzE",
+          "answer": "jgYZqwzp"
+        },
+        {
+          "idx": "5tldogbu",
+          "answer": "jgYZqwzp"
+        }
+      ],
+      "hash": "a14e334b"
+    },
+    "61216": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_JAbuMPg4",
+          "answer": "food deserts"
+        }
+      ],
+      "hash": "aacad7e2"
+    },
+    "61217": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_fqrhmFMT",
+          "answer": "Food"
+        },
+        {
+          "idx": "zty_fb_OMKVMa3n",
+          "answer": "food"
+        }
+      ],
+      "hash": "0f5bfb12"
+    },
+    "61218": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_1xGpp7W6",
+          "answer": "vacant lots"
+        },
+        {
+          "idx": "zty_fb_Z4DFlQtT",
+          "answer": "tomato plants"
+        }
+      ],
+      "hash": "41cc11ba"
+    },
+    "61219": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_Zi0hnkgq",
+          "answer": "green beans"
+        }
+      ],
+      "hash": "34f274cc"
+    },
+    "61220": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_ExonFoYG",
+          "answer": "Gardening"
+        },
+        {
+          "idx": "zty_fb_cfGr8C3J",
+          "answer": "strawberries"
+        }
+      ],
+      "hash": "ae546cb7"
+    },
+    "61221": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_EJuHa0kl",
+          "answer": "grow"
+        },
+        {
+          "idx": "zty_fb_Zr3h8qgf",
+          "answer": "eat"
+        }
+      ],
+      "hash": "66c41868"
+    },
+    "61224": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "dsWpM7uE",
+          "answer": "vWo0ZI4b"
+        },
+        {
+          "idx": "Yl40mrWl",
+          "answer": "ctnwAxjo"
+        },
+        {
+          "idx": "BLtSpE7W",
+          "answer": "ctnwAxjo"
+        },
+        {
+          "idx": "gXbVgDJv",
+          "answer": "vWo0ZI4b"
+        },
+        {
+          "idx": "jFuzwSuk",
+          "answer": "ctnwAxjo"
+        }
+      ],
+      "hash": "c73e5902"
+    },
+    "61226": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "zZHb94QT",
+          "answer": "tq9w01lJ"
+        },
+        {
+          "idx": "vqQiOMPJ",
+          "answer": "tq9w01lJ"
+        },
+        {
+          "idx": "A6SZLG9s",
+          "answer": "fAVQiVPi"
+        },
+        {
+          "idx": "4BAmZXo4",
+          "answer": "fAVQiVPi"
+        },
+        {
+          "idx": "jHl2KyhN",
+          "answer": "fAVQiVPi"
+        },
+        {
+          "idx": "aQyzT0yQ",
+          "answer": "tq9w01lJ"
+        }
+      ],
+      "hash": "b9a260f7"
+    },
+    "61227": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_sCBzMS12",
+          "answer": "More healthy food is available."
+        },
+        {
+          "idx": "zty_fb_wSARxQyw",
+          "answer": "Gardens can be local, so everyone can get food."
+        },
+        {
+          "idx": "zty_fb_M770GZd9",
+          "answer": "The land is being used for something helpful."
+        },
+        {
+          "idx": "zty_fb_HuLAi0H2",
+          "answer": "Gardening gives kids healthy food and teaches them how to work hard for their community."
+        }
+      ],
+      "hash": "c111cf14"
+    },
+    "61229": {
+      "type": "choice_single",
+      "answer": "EBAG4Qc2",
+      "hash": "9812b894"
+    },
+    "61230": {
+      "type": "choice_single",
+      "answer": "5Usd6ip8",
+      "hash": "9a81d51b"
+    },
+    "61231": {
+      "type": "choice_single",
+      "answer": "EHx0C3dn",
+      "hash": "507830af"
+    },
+    "61232": {
+      "type": "choice_single",
+      "answer": "wU50po4w",
+      "hash": "e3399727"
+    },
+    "61233": {
+      "type": "choice_single",
+      "answer": "l8Lp7eyZ",
+      "hash": "b739c6ee"
+    },
+    "61235": {
+      "type": "choice_single",
+      "answer": "UGhYGA4h",
+      "hash": "8dbf64d0"
+    },
+    "61236": {
+      "type": "choice_single",
+      "answer": "TFrpPNHA",
+      "hash": "3d269259"
+    },
+    "61237": {
+      "type": "fill_image",
+      "answer": [
+        {
+          "idx": "bb0sErnO",
+          "answer": "4"
+        },
+        {
+          "idx": "kVj8Rfcx",
+          "answer": "1"
+        },
+        {
+          "idx": "S3DLSFpK",
+          "answer": "6"
+        },
+        {
+          "idx": "PAUpqDtf",
+          "answer": "9"
+        },
+        {
+          "idx": "RqqC2Hsd",
+          "answer": "8"
+        },
+        {
+          "idx": "cXeHgYj0",
+          "answer": "7"
+        },
+        {
+          "idx": "ShUNNmEY",
+          "answer": "2"
+        },
+        {
+          "idx": "IO926Hd7",
+          "answer": "3"
+        },
+        {
+          "idx": "C4T3ApzO",
+          "answer": "5"
+        }
+      ],
+      "hash": "f400cea2"
+    },
+    "61238": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_S83vKauE",
+          "answer": "go through customs"
+        },
+        {
+          "idx": "zty_fb_MMWYJVSP",
+          "answer": "go through security"
+        },
+        {
+          "idx": "zty_fb_XdLeedXv",
+          "answer": "check in"
+        },
+        {
+          "idx": "zty_fb_MG1qTNbP",
+          "answer": "buy duty-free goods"
+        },
+        {
+          "idx": "zty_fb_osjlOtFB",
+          "answer": "board the airplane"
+        },
+        {
+          "idx": "zty_fb_YxNequwa",
+          "answer": "claim your baggage"
+        }
+      ],
+      "hash": "9d33840a"
+    },
+    "61241": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_VJZTCPqQ",
+          "answer": "your"
+        },
+        {
+          "idx": "zty_fb_YdSZ6SVQ",
+          "answer": "mine"
+        }
+      ],
+      "hash": "0c5dd06c"
+    },
+    "61242": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_lS2ahuPz",
+          "answer": "hers"
+        }
+      ],
+      "hash": "b332acec"
+    },
+    "61243": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_mqNjcX6g",
+          "answer": "Whose"
+        },
+        {
+          "idx": "zty_fb_kbhkaXFn",
+          "answer": "belongs to"
+        }
+      ],
+      "hash": "b6cc249a"
+    },
+    "61244": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_pGJi72H8",
+          "answer": "They belong to me. They're mine."
+        },
+        {
+          "idx": "zty_fb_lLonfUcc",
+          "answer": "It belongs to my sister. It's hers."
+        },
+        {
+          "idx": "zty_fb_FZCTdE5e",
+          "answer": "They belong to John and Lucy. They're theirs."
+        },
+        {
+          "idx": "zty_fb_87LKvyY0",
+          "answer": "They belong to Logan and me. They're ours."
+        }
+      ],
+      "hash": "2f06e576"
+    },
+    "61245": {
+      "type": "fill_dialog",
+      "answer": [
+        {
+          "idx": "zty_fb_c3MWUnsU",
+          "answer": "mine"
+        },
+        {
+          "idx": "zty_fb_4aAv2SNc",
+          "answer": "your bag"
+        },
+        {
+          "idx": "zty_fb_hNvYbqyl",
+          "answer": "mine is black"
+        },
+        {
+          "idx": "zty_fb_lS98AmtE",
+          "answer": "belongs to"
+        },
+        {
+          "idx": "zty_fb_vN2WjhlE",
+          "answer": "Excuse me"
+        },
+        {
+          "idx": "zty_fb_jTWGuENW",
+          "answer": "belong to"
+        },
+        {
+          "idx": "zty_fb_noB7cop1",
+          "answer": "mine"
+        }
+      ],
+      "hash": "0cd9039f"
+    },
+    "61250": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "TQzzCm0B",
+          "answer": [
+            "m3IxW9uw"
+          ]
+        },
+        {
+          "idx": "gBuWiN4O",
+          "answer": [
+            "eT0EjoKx"
+          ]
+        },
+        {
+          "idx": "qXqUYNDs",
+          "answer": [
+            "tqng65gC"
+          ]
+        }
+      ],
+      "hash": "86d73ae5"
+    },
+    "61251": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "uD4PmplQ",
+          "answer": "825DGsQz"
+        },
+        {
+          "idx": "lpDYNPFA",
+          "answer": "eioVYdQU"
+        },
+        {
+          "idx": "6GmKRuRM",
+          "answer": "825DGsQz"
+        },
+        {
+          "idx": "ZDFtMfkf",
+          "answer": "eioVYdQU"
+        },
+        {
+          "idx": "PLQ3C8QD",
+          "answer": "825DGsQz"
+        },
+        {
+          "idx": "uQMupqDu",
+          "answer": "eioVYdQU"
+        }
+      ],
+      "hash": "85deac68"
+    },
+    "61260": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_MMETbOCu",
+          "answer": "John"
+        },
+        {
+          "idx": "zty_fb_Nr5MYC2B",
+          "answer": "New York"
+        },
+        {
+          "idx": "zty_fb_OHBOU6E2",
+          "answer": "/ (N/A)"
+        },
+        {
+          "idx": "zty_fb_kYUC6sva",
+          "answer": "Smith"
+        },
+        {
+          "idx": "zty_fb_KwvsaQKV",
+          "answer": "The Grand Hilton Hotel, 1335 Sixth Avenue, New York, N.Y. 10019"
+        },
+        {
+          "idx": "zty_fb_B5CvAwBj",
+          "answer": "09/29/2002"
+        },
+        {
+          "idx": "zty_fb_vFqy3Mkm",
+          "answer": "Paris, France"
+        },
+        {
+          "idx": "zty_fb_ylY5pkRN",
+          "answer": "01/03/2027"
+        },
+        {
+          "idx": "zty_fb_Mw7sJGPW",
+          "answer": "French"
+        },
+        {
+          "idx": "zty_fb_jFnv5MNZ",
+          "answer": "01/15/2027"
+        },
+        {
+          "idx": "zty_fb_TodTpXQX",
+          "answer": "China"
+        },
+        {
+          "idx": "zty_fb_ldfPQavT",
+          "answer": "Vacation"
+        }
+      ],
+      "hash": "bddc54cc"
+    },
+    "61262": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_H9z4QP0s",
+          "answer": "international driver's license"
+        },
+        {
+          "idx": "zty_fb_z0Mybe1E",
+          "answer": "visa"
+        },
+        {
+          "idx": "zty_fb_cMYtj13c",
+          "answer": "travel insurance"
+        },
+        {
+          "idx": "zty_fb_ebWvmJQ4",
+          "answer": "passport"
+        },
+        {
+          "idx": "zty_fb_BlrCXkGD",
+          "answer": "airline ticket"
+        }
+      ],
+      "hash": "f2d97003"
+    },
+    "61268": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_ralo8zwz",
+          "answer": "Should I bring / take a sweater to the beach?"
+        }
+      ],
+      "hash": "89784762"
+    },
+    "61269": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_DC88NAEC",
+          "answer": "Should I use a credit card?"
+        }
+      ],
+      "hash": "b9203551"
+    },
+    "61270": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_DfcjXvCJ",
+          "answer": "Should I use / carry cash?"
+        }
+      ],
+      "hash": "af5d68a2"
+    },
+    "61273": {
+      "type": "choice_single",
+      "answer": "Tc5ULvv5",
+      "hash": "b6f21615"
+    },
+    "61274": {
+      "type": "choice_single",
+      "answer": "3LafJCvt",
+      "hash": "b95aa6a2"
+    },
+    "61275": {
+      "type": "choice_single",
+      "answer": "pvE7voJv",
+      "hash": "e739605b"
+    },
+    "61279": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "p5RrPH4y",
+          "answer": "wUoin2d7"
+        },
+        {
+          "idx": "gB2WdEmr",
+          "answer": "bwOiEozw"
+        },
+        {
+          "idx": "USzytShU",
+          "answer": "wUoin2d7"
+        },
+        {
+          "idx": "OHyUawC5",
+          "answer": "bwOiEozw"
+        },
+        {
+          "idx": "Ys2RDEgD",
+          "answer": "bwOiEozw"
+        }
+      ],
+      "hash": "655ff503"
+    },
+    "61280": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_aRZkaB2G",
+          "answer": "shares some tips"
+        },
+        {
+          "idx": "zty_fb_BGIFkQQj",
+          "answer": "documents"
+        },
+        {
+          "idx": "zty_fb_zi0eRrKZ",
+          "answer": "visas"
+        },
+        {
+          "idx": "zty_fb_4oINXACF",
+          "answer": "expiration date"
+        },
+        {
+          "idx": "zty_fb_zhLWFTTU",
+          "answer": "less than"
+        },
+        {
+          "idx": "zty_fb_ze9y2Z41",
+          "answer": "travel insurance"
+        },
+        {
+          "idx": "zty_fb_v5wxCjMA",
+          "answer": "Medical bills"
+        },
+        {
+          "idx": "zty_fb_zB2vYyUD",
+          "answer": "make copies of"
+        },
+        {
+          "idx": "zty_fb_HweU1QNp",
+          "answer": "credit cards"
+        },
+        {
+          "idx": "zty_fb_GJ5Pzv0i",
+          "answer": "travel light"
+        },
+        {
+          "idx": "zty_fb_oT4vHdEV",
+          "answer": "take the minimum"
+        },
+        {
+          "idx": "zty_fb_ts5AONCY",
+          "answer": "check-in bag"
+        },
+        {
+          "idx": "zty_fb_J40l7m1A",
+          "answer": "carry-on bag"
+        },
+        {
+          "idx": "zty_fb_CWWmBKJj",
+          "answer": "suitcases"
+        },
+        {
+          "idx": "zty_fb_8Z0QEDiB",
+          "answer": "brightly colored"
+        },
+        {
+          "idx": "zty_fb_Bxu1M5jG",
+          "answer": "first piece of advice"
+        },
+        {
+          "idx": "zty_fb_2biHvtMw",
+          "answer": "pass the time"
+        },
+        {
+          "idx": "zty_fb_2JcWjCKi",
+          "answer": "delayed flight"
+        },
+        {
+          "idx": "zty_fb_Xi3Wocs0",
+          "answer": "a sweater"
+        },
+        {
+          "idx": "zty_fb_KtTZN8IO",
+          "answer": "night flight"
+        },
+        {
+          "idx": "zty_fb_xuSlWusn",
+          "answer": "airline food"
+        },
+        {
+          "idx": "zty_fb_oMtlIJ79",
+          "answer": "a snack"
+        }
+      ],
+      "hash": "87d7ec1e"
+    },
+    "61281": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_Q6aP4hM1",
+          "answer": "less than six months left on my passport"
+        },
+        {
+          "idx": "zty_fb_cAmKFq0q",
+          "answer": "see my bag on the airport carousel"
+        },
+        {
+          "idx": "zty_fb_9Q52Hhdm",
+          "answer": "pass the time"
+        },
+        {
+          "idx": "zty_fb_FOAo3GUC",
+          "answer": "delayed flight"
+        }
+      ],
+      "hash": "8e8eb246"
+    },
+    "61286": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "wZYNX9yQ",
+          "answer": "nYEgI0To"
+        },
+        {
+          "idx": "yGFZ380c",
+          "answer": "ZwF9nopV"
+        },
+        {
+          "idx": "JW1w3krG",
+          "answer": "YVzI9crC"
+        },
+        {
+          "idx": "wP48IdsG",
+          "answer": "pLANdZT1"
+        },
+        {
+          "idx": "SCZqVYrX",
+          "answer": "dNeccX3H"
+        }
+      ],
+      "hash": "ad397619"
+    },
+    "61287": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "MZqqAtmw",
+          "answer": "BIkHs2A1"
+        },
+        {
+          "idx": "bN39sfWZ",
+          "answer": "UiNEZmLU"
+        },
+        {
+          "idx": "Zwt9ss7P",
+          "answer": "UiNEZmLU"
+        },
+        {
+          "idx": "NlHMVrYE",
+          "answer": "BIkHs2A1"
+        },
+        {
+          "idx": "OLt8xIpj",
+          "answer": "BIkHs2A1"
+        }
+      ],
+      "hash": "357c143a"
+    },
+    "61289": {
+      "type": "choice_single",
+      "answer": "QgbGlGPX",
+      "hash": "6901f9cf"
+    },
+    "61290": {
+      "type": "choice_single",
+      "answer": "1iWE7dDM",
+      "hash": "22a37f26"
+    },
+    "61291": {
+      "type": "choice_single",
+      "answer": "R0xcbtuX",
+      "hash": "edf96983"
+    },
+    "61292": {
+      "type": "choice_single",
+      "answer": "PqjLrAme",
+      "hash": "408cb250"
+    },
+    "61293": {
+      "type": "choice_single",
+      "answer": "CUaSmTa0",
+      "hash": "517be8ac"
+    },
+    "61294": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_SN2YEZvd",
+          "answer": "natural"
+        },
+        {
+          "idx": "zty_fb_y87pAj7e",
+          "answer": "adventure sports"
+        },
+        {
+          "idx": "zty_fb_ehyGriBA",
+          "answer": "bungee jumping"
+        },
+        {
+          "idx": "zty_fb_4qOcb0m7",
+          "answer": "designed"
+        },
+        {
+          "idx": "zty_fb_wZyPMfGR",
+          "answer": "shallow"
+        },
+        {
+          "idx": "zty_fb_FXkb0eFm",
+          "answer": "a thrill"
+        },
+        {
+          "idx": "zty_fb_nzEnmHVW",
+          "answer": "adventure sport"
+        },
+        {
+          "idx": "zty_fb_Pw475O7l",
+          "answer": "hike"
+        },
+        {
+          "idx": "zty_fb_4tshwTY8",
+          "answer": "flight"
+        },
+        {
+          "idx": "zty_fb_TEvN7UEy",
+          "answer": "adventure sports"
+        },
+        {
+          "idx": "zty_fb_iA3peNFE",
+          "answer": "tourism industry"
+        },
+        {
+          "idx": "zty_fb_VwnENjCh",
+          "answer": "adventurous culture"
+        },
+        {
+          "idx": "zty_fb_4JopjIaL",
+          "answer": "birthplace of adventure tourism"
+        }
+      ],
+      "hash": "b3139f30"
+    },
+    "61298": {
+      "type": "choice_single",
+      "answer": "TPSxrESn",
+      "hash": "261b4c02"
+    },
+    "61299": {
+      "type": "choice_single",
+      "answer": "8yik1eOt",
+      "hash": "7b2d4a92"
+    },
+    "61300": {
+      "type": "choice_single",
+      "answer": "ScVEfPSl",
+      "hash": "76cf77dd"
+    },
+    "61301": {
+      "type": "choice_single",
+      "answer": "DoR6P6Pc",
+      "hash": "0b57731d"
+    },
+    "61302": {
+      "type": "choice_single",
+      "answer": "EvGgAzyN",
+      "hash": "a8a8f5da"
+    },
+    "61304": {
+      "type": "choice_single",
+      "answer": "MUS84ZBn",
+      "hash": "73ac8024"
+    },
+    "61305": {
+      "type": "choice_single",
+      "answer": "RRKy4MRj",
+      "hash": "96e348f1"
+    },
+    "61306": {
+      "type": "choice_single",
+      "answer": "sio7cCqV",
+      "hash": "e919551f"
+    },
+    "61307": {
+      "type": "choice_single",
+      "answer": "7jy8U6EQ",
+      "hash": "19bb25de"
+    },
+    "61308": {
+      "type": "choice_single",
+      "answer": "fT56yU4l",
+      "hash": "52ed15f8"
+    },
+    "61312": {
+      "type": "choice_single",
+      "answer": "MojLswXI",
+      "hash": "25d41492"
+    },
+    "61313": {
+      "type": "choice_single",
+      "answer": "IlOhLZt5",
+      "hash": "bab24031"
+    },
+    "61314": {
+      "type": "choice_single",
+      "answer": "jaAIC5EH",
+      "hash": "635ae7b0"
+    },
+    "61315": {
+      "type": "choice_single",
+      "answer": "pzygu0fg",
+      "hash": "5bf452e6"
+    },
+    "61316": {
+      "type": "choice_single",
+      "answer": "RWqKCh7Y",
+      "hash": "2f3efefa"
+    },
+    "61317": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_SJjkyFAN",
+          "answer": "attend the Canton Fair"
+        },
+        {
+          "idx": "zty_fb_cT61a7m9",
+          "answer": "the company's achievements"
+        },
+        {
+          "idx": "zty_fb_LusXpzcH",
+          "answer": "the opening session"
+        },
+        {
+          "idx": "zty_fb_wJkznugZ",
+          "answer": "team-building games"
+        },
+        {
+          "idx": "zty_fb_aQpsmvJl",
+          "answer": "a tea ceremony"
+        },
+        {
+          "idx": "zty_fb_9UcRhrfV",
+          "answer": "product presentation"
+        },
+        {
+          "idx": "zty_fb_FHetHwfG",
+          "answer": "a Cantonese restaurant"
+        },
+        {
+          "idx": "zty_fb_zxUXj0sM",
+          "answer": "visit Canton Tower"
+        },
+        {
+          "idx": "zty_fb_iEsxxWXb",
+          "answer": "a Pearl River cruise"
+        }
+      ],
+      "hash": "b769d739"
+    },
+    "61319": {
+      "type": "choice_single",
+      "answer": "Yzyc6Nhl",
+      "hash": "fcc64527"
+    },
+    "61320": {
+      "type": "choice_single",
+      "answer": "zT3FzMzI",
+      "hash": "b64a9341"
+    },
+    "61321": {
+      "type": "choice_single",
+      "answer": "6rKO6vQu",
+      "hash": "65e2d1b4"
+    },
+    "61322": {
+      "type": "choice_single",
+      "answer": "v2uoIUvl",
+      "hash": "ad094906"
+    },
+    "61323": {
+      "type": "essay_translate",
+      "answer": {
+        "answer": "之后，我们会在一家供应点心、烧鹅和馄饨汤等特色美食的粤菜馆享用午餐。然后他们将参观广州塔以欣赏全景，并在一天结束时乘坐珠江游船欣赏城市灯光。",
+        "annex": []
+      },
+      "hash": "ac951659"
+    },
+    "61327": {
+      "type": "choice_single",
+      "answer": "gcsIXiKK",
+      "hash": "5380998f"
+    },
+    "61328": {
+      "type": "choice_single",
+      "answer": "GXJk9TgT",
+      "hash": "f2aa2656"
+    },
+    "61329": {
+      "type": "choice_single",
+      "answer": "fwL7yvrR",
+      "hash": "1c5df8b0"
+    },
+    "61330": {
+      "type": "choice_single",
+      "answer": "AS3wIzct",
+      "hash": "b3f57bb4"
+    },
+    "61331": {
+      "type": "choice_single",
+      "answer": "OKhz2679",
+      "hash": "c7688b85"
+    },
+    "61333": {
+      "type": "choice_single",
+      "answer": "dVxzzTqV",
+      "hash": "97314ef7"
+    },
+    "61334": {
+      "type": "choice_single",
+      "answer": "a03KYkCx",
+      "hash": "d625a553"
+    },
+    "61337": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_GSuB6BMT",
+          "answer": "heart"
+        },
+        {
+          "idx": "zty_fb_0duMaY1d",
+          "answer": "vein"
+        },
+        {
+          "idx": "zty_fb_rMATEBgQ",
+          "answer": "artery"
+        },
+        {
+          "idx": "zty_fb_E9UTmkSx",
+          "answer": "lungs"
+        },
+        {
+          "idx": "zty_fb_EIx1Rhdz",
+          "answer": "skin"
+        },
+        {
+          "idx": "zty_fb_VHKzhsn3",
+          "answer": "muscle"
+        },
+        {
+          "idx": "zty_fb_izsJxBhm",
+          "answer": "brain"
+        },
+        {
+          "idx": "zty_fb_0KppazU1",
+          "answer": "liver"
+        },
+        {
+          "idx": "zty_fb_T0t5Xodk",
+          "answer": "stomach"
+        },
+        {
+          "idx": "zty_fb_iQDFWs2r",
+          "answer": "small intestine"
+        },
+        {
+          "idx": "zty_fb_tX6ZOi0V",
+          "answer": "large intestine"
+        },
+        {
+          "idx": "zty_fb_zEelaFE6",
+          "answer": "bone"
+        }
+      ],
+      "hash": "729998f0"
+    },
+    "61338": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_QB28qXa8",
+          "answer": "lungs"
+        },
+        {
+          "idx": "zty_fb_R1Jtw4Pf",
+          "answer": "heart"
+        },
+        {
+          "idx": "zty_fb_OwNxSzFU",
+          "answer": "stomach"
+        },
+        {
+          "idx": "zty_fb_wTrwmFhJ",
+          "answer": "small intestine"
+        },
+        {
+          "idx": "zty_fb_e0fXniH7",
+          "answer": "skin"
+        }
+      ],
+      "hash": "7a37b726"
+    },
+    "61339": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_r28uCBcv",
+          "answer": "not as healthy as"
+        },
+        {
+          "idx": "zty_fb_whQoBr3a",
+          "answer": "not as fast as"
+        },
+        {
+          "idx": "zty_fb_3lfF2QfC",
+          "answer": "as important as"
+        },
+        {
+          "idx": "zty_fb_9l4OYcna",
+          "answer": "not as tasty as"
+        },
+        {
+          "idx": "zty_fb_E4BAE4U3",
+          "answer": "as harmful as"
+        },
+        {
+          "idx": "zty_fb_P0m9nWmi",
+          "answer": "not as nutritious as"
+        }
+      ],
+      "hash": "6bd6aeeb"
+    },
+    "61341": {
+      "type": "fill_dialog",
+      "answer": [
+        {
+          "idx": "zty_fb_Lj5B6Mja",
+          "answer": "brain"
+        },
+        {
+          "idx": "zty_fb_fcxU9O8j",
+          "answer": "anything else"
+        },
+        {
+          "idx": "zty_fb_7NYtKkHq",
+          "answer": "low in fat"
+        },
+        {
+          "idx": "zty_fb_re8YvfKs",
+          "answer": "arteries"
+        },
+        {
+          "idx": "zty_fb_M9UlDQPZ",
+          "answer": "high in protein"
+        },
+        {
+          "idx": "zty_fb_SRNstk8x",
+          "answer": "build muscles"
+        },
+        {
+          "idx": "zty_fb_9IQqcPDs",
+          "answer": "as good as"
+        },
+        {
+          "idx": "zty_fb_4fwQX3RL",
+          "answer": "calcium"
+        },
+        {
+          "idx": "zty_fb_5H9iDm0z",
+          "answer": "bones"
+        }
+      ],
+      "hash": "0422466b"
+    },
+    "61346": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_y9piHN6v",
+          "answer": "knee hurts, arm hurts, headache, foot hurts"
+        },
+        {
+          "idx": "zty_fb_VjkPtcbZ",
+          "answer": "cough, stomachache, fever"
+        }
+      ],
+      "hash": "fd76f44d"
+    },
+    "61347": {
+      "type": "fill_image",
+      "answer": [
+        {
+          "idx": "aKjR1KwK",
+          "answer": "d, f, h, j"
+        },
+        {
+          "idx": "06zHbEdQ",
+          "answer": "b, d, e, g"
+        },
+        {
+          "idx": "4ScPrNna",
+          "answer": "d, k"
+        },
+        {
+          "idx": "5Ja5hhjs",
+          "answer": "a, c, d, i"
+        }
+      ],
+      "hash": "bbf7802d"
+    },
+    "61349": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_hJ6qgBEi",
+          "answer": "you"
+        },
+        {
+          "idx": "zty_fb_9ufBk2QA",
+          "answer": "toothache"
+        },
+        {
+          "idx": "zty_fb_CMEFExe9",
+          "answer": "hurt"
+        },
+        {
+          "idx": "zty_fb_xidlMDiN",
+          "answer": "here"
+        },
+        {
+          "idx": "zty_fb_qbw3wbFr",
+          "answer": "problem"
+        }
+      ],
+      "hash": "773066ff"
+    },
+    "61355": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_xMYMskeT",
+          "answer": "insomnia"
+        },
+        {
+          "idx": "zty_fb_tPkivSAD",
+          "answer": "pimple"
+        },
+        {
+          "idx": "zty_fb_K2kKCL7n",
+          "answer": "headache"
+        },
+        {
+          "idx": "zty_fb_suOSDWDt",
+          "answer": "sore throat"
+        },
+        {
+          "idx": "zty_fb_oNKOJ3u3",
+          "answer": "fever"
+        },
+        {
+          "idx": "zty_fb_AKEQAr7k",
+          "answer": "indigestion"
+        },
+        {
+          "idx": "zty_fb_FZEV8XxD",
+          "answer": "nausea"
+        },
+        {
+          "idx": "zty_fb_G9jIaB8p",
+          "answer": "hiccups"
+        }
+      ],
+      "hash": "f159faa8"
+    },
+    "61356": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "VpWjGerG",
+          "answer": [
+            "1dDkl3cf"
+          ]
+        },
+        {
+          "idx": "2PGfzNi4",
+          "answer": [
+            "HJZ0RbHx"
+          ]
+        },
+        {
+          "idx": "mpdfNmKi",
+          "answer": [
+            "2RZ5UqfV"
+          ]
+        },
+        {
+          "idx": "DRDjET6c",
+          "answer": [
+            "sAlHDmNi"
+          ]
+        },
+        {
+          "idx": "amzFvL8w",
+          "answer": [
+            "66oUwSBO"
+          ]
+        },
+        {
+          "idx": "XjFs51hq",
+          "answer": [
+            "3vK6Iqyj"
+          ]
+        },
+        {
+          "idx": "VUR4Me6t",
+          "answer": [
+            "O5irTZLh"
+          ]
+        },
+        {
+          "idx": "4hIu94zu",
+          "answer": [
+            "wtqODOkb"
+          ]
+        }
+      ],
+      "hash": "a9259f7d"
+    },
+    "61357": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_2OE2nMFl",
+          "answer": "lemon"
+        },
+        {
+          "idx": "zty_fb_yc33nADN",
+          "answer": "ginger"
+        },
+        {
+          "idx": "zty_fb_IvPLlOlR",
+          "answer": "olive oil"
+        },
+        {
+          "idx": "zty_fb_IxTzBdry",
+          "answer": "onion"
+        }
+      ],
+      "hash": "6b068733"
+    },
+    "61358": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "HDS08AN8",
+          "answer": "M7feKDQ2"
+        },
+        {
+          "idx": "12oPvzB3",
+          "answer": "rL9qALJ8"
+        },
+        {
+          "idx": "pzJ9BItA",
+          "answer": "rL9qALJ8"
+        },
+        {
+          "idx": "rEGaG3Mt",
+          "answer": "M7feKDQ2"
+        },
+        {
+          "idx": "NJmyjzL3",
+          "answer": "M7feKDQ2"
+        }
+      ],
+      "hash": "18e1b3b7"
+    },
+    "61359": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "JHj0eL60",
+          "answer": [
+            "Rpp2vO0T"
+          ]
+        },
+        {
+          "idx": "Mn6LxkyD",
+          "answer": [
+            "SQvAexpS"
+          ]
+        },
+        {
+          "idx": "RSXipf7j",
+          "answer": [
+            "CI0uXGH7"
+          ]
+        },
+        {
+          "idx": "oNVTjDp9",
+          "answer": [
+            "S38LYvGQ"
+          ]
+        },
+        {
+          "idx": "g05u2mew",
+          "answer": [
+            "6bD57VV5"
+          ]
+        },
+        {
+          "idx": "G89dhIQw",
+          "answer": [
+            "N5FMgrgb"
+          ]
+        }
+      ],
+      "hash": "89115db8"
+    },
+    "61361": {
+      "type": "choice_single",
+      "answer": "XdWCdmno",
+      "hash": "e45efb0b"
+    },
+    "61362": {
+      "type": "choice_single",
+      "answer": "Ek8DsU12",
+      "hash": "6f9aa964"
+    },
+    "61363": {
+      "type": "choice_single",
+      "answer": "EIdKP77X",
+      "hash": "e02305b5"
+    },
+    "61367": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_HRECo0RY",
+          "answer": "spoonful"
+        }
+      ],
+      "hash": "e144fa55"
+    },
+    "61369": {
+      "type": "choice_single",
+      "answer": "uHqGcMfx",
+      "hash": "c120dd62"
+    },
+    "61370": {
+      "type": "choice_single",
+      "answer": "2d9rJtdq",
+      "hash": "a71eed9e"
+    },
+    "61371": {
+      "type": "choice_single",
+      "answer": "SeWLljVc",
+      "hash": "8717854b"
+    },
+    "61372": {
+      "type": "choice_single",
+      "answer": "2RjrikOL",
+      "hash": "b3530206"
+    },
+    "61373": {
+      "type": "choice_single",
+      "answer": "KAOzkMNW",
+      "hash": "567105f9"
+    },
+    "61374": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_ym2GSPJ4",
+          "answer": "laughter is the best medicine"
+        },
+        {
+          "idx": "zty_fb_QnDHu3FH",
+          "answer": "agree with"
+        },
+        {
+          "idx": "zty_fb_fBGYpUoi",
+          "answer": "laughter"
+        },
+        {
+          "idx": "zty_fb_CjJp9kTs",
+          "answer": "muscles"
+        },
+        {
+          "idx": "zty_fb_344pK2Vc",
+          "answer": "organ"
+        },
+        {
+          "idx": "zty_fb_PKaB7iXo",
+          "answer": "breathe quickly"
+        },
+        {
+          "idx": "zty_fb_clJlvjWl",
+          "answer": "shoulders"
+        },
+        {
+          "idx": "zty_fb_1jAvdcE9",
+          "answer": "blood pressure"
+        },
+        {
+          "idx": "zty_fb_AOkHFEYG",
+          "answer": "circulation"
+        },
+        {
+          "idx": "zty_fb_0bRNssyq",
+          "answer": "heartbeat"
+        },
+        {
+          "idx": "zty_fb_cmrAH3we",
+          "answer": "a natural painkiller"
+        },
+        {
+          "idx": "zty_fb_wW2dwf9k",
+          "answer": "the same as"
+        },
+        {
+          "idx": "zty_fb_kUmI9GcT",
+          "answer": "relaxation"
+        },
+        {
+          "idx": "zty_fb_mnZemjsv",
+          "answer": "sick"
+        },
+        {
+          "idx": "zty_fb_78tDYJK2",
+          "answer": "laughter clubs"
+        },
+        {
+          "idx": "zty_fb_uZ3es5e5",
+          "answer": "improve people's health"
+        },
+        {
+          "idx": "zty_fb_57ubts4v",
+          "answer": "India"
+        },
+        {
+          "idx": "zty_fb_zZEwzwcn",
+          "answer": "countries"
+        },
+        {
+          "idx": "zty_fb_tGwCwX5N",
+          "answer": "450 laughter clubs"
+        },
+        {
+          "idx": "zty_fb_bOuM3nv3",
+          "answer": "India"
+        },
+        {
+          "idx": "zty_fb_RqqGXvJR",
+          "answer": "join a laughter club"
+        },
+        {
+          "idx": "zty_fb_U27M1mfk",
+          "answer": "once a day"
+        },
+        {
+          "idx": "zty_fb_FI8OC6Sn",
+          "answer": "jokes"
+        },
+        {
+          "idx": "zty_fb_WTlARzBI",
+          "answer": "as a kind of exercise"
+        },
+        {
+          "idx": "zty_fb_tCxZrGFW",
+          "answer": "afterwards"
+        },
+        {
+          "idx": "zty_fb_SbX4aslB",
+          "answer": "pay"
+        },
+        {
+          "idx": "zty_fb_fsoRDLIi",
+          "answer": "join a laughter club"
+        },
+        {
+          "idx": "zty_fb_PzrPm56s",
+          "answer": "in different ways"
+        },
+        {
+          "idx": "zty_fb_hOlNxBes",
+          "answer": "in different situations"
+        },
+        {
+          "idx": "zty_fb_X98hB2bO",
+          "answer": "special"
+        },
+        {
+          "idx": "zty_fb_FuTHpvGr",
+          "answer": "following"
+        },
+        {
+          "idx": "zty_fb_aFvuxjZm",
+          "answer": "a sharp pain"
+        },
+        {
+          "idx": "zty_fb_Cmy5xQml",
+          "answer": "take out the spoon"
+        }
+      ],
+      "hash": "f585c7d5"
+    },
+    "61375": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_3LmbkgJV",
+          "answer": "studying laughter seriously"
+        },
+        {
+          "idx": "zty_fb_HOffBC88",
+          "answer": "goes down"
+        },
+        {
+          "idx": "zty_fb_iIscJe45",
+          "answer": "a natural painkiller"
+        },
+        {
+          "idx": "zty_fb_rB1FenCF",
+          "answer": "improve their health"
+        },
+        {
+          "idx": "zty_fb_48MSRmK3",
+          "answer": "in different ways"
+        }
+      ],
+      "hash": "1c66c08e"
+    },
+    "61378": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "6PmPrPbA",
+          "answer": "9HDaOUMr"
+        },
+        {
+          "idx": "oFHGDnOx",
+          "answer": "Qrao5k14"
+        },
+        {
+          "idx": "UVAUDrdZ",
+          "answer": "gooomgHp"
+        },
+        {
+          "idx": "8UNwcFzG",
+          "answer": "4qfEaKuH"
+        },
+        {
+          "idx": "QikqRowF",
+          "answer": "6nnHoZwj"
+        },
+        {
+          "idx": "z4Unqt3M",
+          "answer": "DXcMF4do"
+        },
+        {
+          "idx": "sZFi7tpL",
+          "answer": "OcGcNU2F"
+        }
+      ],
+      "hash": "48450cab"
+    },
+    "61379": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_eZbQvl8n",
+          "answer": "fighter"
+        },
+        {
+          "idx": "zty_fb_mXzls8kS",
+          "answer": "dies"
+        },
+        {
+          "idx": "zty_fb_YRAT1R5W",
+          "answer": "look after"
+        },
+        {
+          "idx": "zty_fb_fMmUDBt9",
+          "answer": "antibiotics"
+        }
+      ],
+      "hash": "4850d282"
+    },
+    "61380": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "dWjfUxNv",
+          "answer": "yKlzY2VW"
+        },
+        {
+          "idx": "zIo2PYz9",
+          "answer": "yKlzY2VW"
+        },
+        {
+          "idx": "o5peSa3U",
+          "answer": "yKlzY2VW"
+        },
+        {
+          "idx": "OM3Xeoz4",
+          "answer": "la6NJBMq"
+        },
+        {
+          "idx": "TRTaY4fZ",
+          "answer": "yKlzY2VW"
+        }
+      ],
+      "hash": "f72414f1"
+    },
+    "61381": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_eaNzPP2Z",
+          "answer": "infection"
+        },
+        {
+          "idx": "zty_fb_IGtWoPdA",
+          "answer": "fighting for"
+        },
+        {
+          "idx": "zty_fb_1JXP0LGZ",
+          "answer": "youngsters"
+        },
+        {
+          "idx": "zty_fb_OCX5D0RR",
+          "answer": "bond so completely with"
+        },
+        {
+          "idx": "zty_fb_LBzvCdoC",
+          "answer": "active"
+        },
+        {
+          "idx": "zty_fb_7KmUML5b",
+          "answer": "like each other's company"
+        }
+      ],
+      "hash": "14082eb3"
+    },
+    "61384": {
+      "type": "choice_single",
+      "answer": "dRmBcIZi",
+      "hash": "240753f2"
+    },
+    "61385": {
+      "type": "choice_single",
+      "answer": "hMC8g8s0",
+      "hash": "adeae93d"
+    },
+    "61386": {
+      "type": "choice_single",
+      "answer": "mLYnvvCp",
+      "hash": "1491f25b"
+    },
+    "61387": {
+      "type": "choice_single",
+      "answer": "f8UhF6pb",
+      "hash": "5b538d2d"
+    },
+    "61388": {
+      "type": "choice_single",
+      "answer": "TkrlKEqP",
+      "hash": "24885c7b"
+    },
+    "61390": {
+      "type": "choice_single",
+      "answer": "QJmzZzc7",
+      "hash": "26aa00a1"
+    },
+    "61391": {
+      "type": "choice_single",
+      "answer": "WMktlhvy",
+      "hash": "9d88d397"
+    },
+    "61392": {
+      "type": "choice_single",
+      "answer": "980ywYiD",
+      "hash": "862caec5"
+    },
+    "61393": {
+      "type": "choice_single",
+      "answer": "2B8U0KG6",
+      "hash": "df5c13d1"
+    },
+    "61394": {
+      "type": "choice_single",
+      "answer": "miFIc4Jb",
+      "hash": "bf596542"
+    },
+    "61400": {
+      "type": "choice_single",
+      "answer": "hEXnloeE",
+      "hash": "7bf6288b"
+    },
+    "61401": {
+      "type": "choice_single",
+      "answer": "xO7wXCeE",
+      "hash": "d6dcdbd5"
+    },
+    "61402": {
+      "type": "choice_single",
+      "answer": "iQXekL4Y",
+      "hash": "1b5cd9fc"
+    },
+    "61403": {
+      "type": "choice_single",
+      "answer": "B8lNMq9G",
+      "hash": "26f9bcfa"
+    },
+    "61404": {
+      "type": "choice_single",
+      "answer": "y60NPSht",
+      "hash": "5309c18c"
+    },
+    "61405": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_1CvD9wgT",
+          "answer": "multipurpose hall"
+        },
+        {
+          "idx": "zty_fb_808XEXOM",
+          "answer": "anniversary celebration"
+        },
+        {
+          "idx": "zty_fb_mNeMmkmc",
+          "answer": "spacious"
+        },
+        {
+          "idx": "zty_fb_kLxCU5JN",
+          "answer": "50 participants"
+        },
+        {
+          "idx": "zty_fb_DZUNFRB2",
+          "answer": "opening session"
+        },
+        {
+          "idx": "zty_fb_y6qanoYk",
+          "answer": "team-building games"
+        },
+        {
+          "idx": "zty_fb_9PrPuaAI",
+          "answer": "tea ceremony"
+        },
+        {
+          "idx": "zty_fb_wjJJ2pAC",
+          "answer": "product presentation"
+        },
+        {
+          "idx": "zty_fb_kjij0iI9",
+          "answer": "a relaxed setting"
+        },
+        {
+          "idx": "zty_fb_vpM1asHy",
+          "answer": "buffet"
+        },
+        {
+          "idx": "zty_fb_jEYav4t5",
+          "answer": "local dishes"
+        },
+        {
+          "idx": "zty_fb_8kRICNYy",
+          "answer": "vegetarian"
+        }
+      ],
+      "hash": "ddb63f05"
+    },
+    "61408": {
+      "type": "choice_single",
+      "answer": "YgcnD0RC",
+      "hash": "226eba48"
+    },
+    "61409": {
+      "type": "choice_single",
+      "answer": "VF1g9QXo",
+      "hash": "c22ebf9e"
+    },
+    "61410": {
+      "type": "choice_single",
+      "answer": "hg7lzZPx",
+      "hash": "3c0ab878"
+    },
+    "61411": {
+      "type": "choice_single",
+      "answer": "Qpnu14ND",
+      "hash": "aa4cdfef"
+    },
+    "61412": {
+      "type": "essay_translate",
+      "answer": {
+        "answer": "——我们需要一个宽敞、通风良好的场地，能够容纳五十名参与者。\n——我们的大厅完全符合要求，空间宽敞，配有空调和视听设备，整体环境专业，契合贵公司的形象。",
+        "annex": []
+      },
+      "hash": "29fd4f78"
+    },
+    "61421": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "2tknc6Ky",
+          "answer": "W2QfNa9W"
+        },
+        {
+          "idx": "QC5wFKFW",
+          "answer": "YqkTjrcb"
+        },
+        {
+          "idx": "VsA7JmgY",
+          "answer": "eMRKkmYZ"
+        },
+        {
+          "idx": "fyZ680Pn",
+          "answer": "bpFWCREr"
+        },
+        {
+          "idx": "4QPbzavF",
+          "answer": "e751fb6z"
+        }
+      ],
+      "hash": "d774af44"
+    },
+    "61422": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_R8tFl3Jz",
+          "answer": "brilliant"
+        },
+        {
+          "idx": "zty_fb_6YakKSh3",
+          "answer": "imagine"
+        },
+        {
+          "idx": "zty_fb_PuK05x9f",
+          "answer": "obvious"
+        },
+        {
+          "idx": "zty_fb_MGKhq3B0",
+          "answer": "block"
+        },
+        {
+          "idx": "zty_fb_O1TFZSj1",
+          "answer": "assumption"
+        }
+      ],
+      "hash": "0251407b"
+    },
+    "61423": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "ewxck6Sk",
+          "answer": "6RTbxIwO"
+        },
+        {
+          "idx": "vwfIjlR7",
+          "answer": "6RTbxIwO"
+        },
+        {
+          "idx": "JM8WVkGG",
+          "answer": "tsrv4wju"
+        },
+        {
+          "idx": "5TzueQw0",
+          "answer": "tsrv4wju"
+        },
+        {
+          "idx": "DH2UVOgf",
+          "answer": "tsrv4wju"
+        }
+      ],
+      "hash": "0eb17eb9"
+    },
+    "61424": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "EwVrsfmc",
+          "answer": "VnSnsB2V"
+        },
+        {
+          "idx": "9UTnIyYm",
+          "answer": "bYCmOgpe"
+        },
+        {
+          "idx": "6h8sh7l3",
+          "answer": "VnSnsB2V"
+        },
+        {
+          "idx": "RNWzwBDQ",
+          "answer": "bYCmOgpe"
+        },
+        {
+          "idx": "Dl6tNg7H",
+          "answer": "VnSnsB2V"
+        }
+      ],
+      "hash": "f930adcb"
+    },
+    "61428": {
+      "type": "choice_single",
+      "answer": "iN5osJf9",
+      "hash": "27254ba0"
+    },
+    "61429": {
+      "type": "choice_single",
+      "answer": "SngVsl0u",
+      "hash": "b69f4068"
+    },
+    "61430": {
+      "type": "choice_single",
+      "answer": "AMVHQtDU",
+      "hash": "6ea3c436"
+    },
+    "61431": {
+      "type": "choice_single",
+      "answer": "HA1mJP4z",
+      "hash": "968cf4da"
+    },
+    "61432": {
+      "type": "choice_single",
+      "answer": "qXyqzIoy",
+      "hash": "fc2c74c2"
+    },
+    "61434": {
+      "type": "choice_single",
+      "answer": "T0Rqx9Ne",
+      "hash": "ac51a061"
+    },
+    "61435": {
+      "type": "choice_single",
+      "answer": "5bBObwqf",
+      "hash": "173ff463"
+    },
+    "61436": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_m9UBYigu",
+          "answer": "holiday"
+        },
+        {
+          "idx": "zty_fb_xjzSaDrb",
+          "answer": "celebrate"
+        },
+        {
+          "idx": "zty_fb_nqtxywMw",
+          "answer": "exciting"
+        },
+        {
+          "idx": "zty_fb_bqQsxioa",
+          "answer": "festival"
+        },
+        {
+          "idx": "zty_fb_ZfYa5oN9",
+          "answer": "takes place"
+        },
+        {
+          "idx": "zty_fb_r3tKUc4Q",
+          "answer": "parade"
+        },
+        {
+          "idx": "zty_fb_8FIrSnAB",
+          "answer": "concerts"
+        },
+        {
+          "idx": "zty_fb_ufwRq90H",
+          "answer": "fireworks"
+        },
+        {
+          "idx": "zty_fb_rxsD7ugT",
+          "answer": "costumes"
+        },
+        {
+          "idx": "zty_fb_BjQCu2kS",
+          "answer": "crowd"
+        },
+        {
+          "idx": "zty_fb_kwsQuf8J",
+          "answer": "100,000"
+        },
+        {
+          "idx": "zty_fb_9Cq8EOoO",
+          "answer": "participated"
+        },
+        {
+          "idx": "zty_fb_gh2OTWRH",
+          "answer": "well-known"
+        },
+        {
+          "idx": "zty_fb_NCgAXz0S",
+          "answer": "annual"
+        }
+      ],
+      "hash": "49432f15"
+    },
+    "61437": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "eyDO6zFG",
+          "answer": [
+            "sY9rY4x6"
+          ]
+        },
+        {
+          "idx": "qXbVzhyV",
+          "answer": [
+            "pq7YsZg2"
+          ]
+        },
+        {
+          "idx": "dBIstlOV",
+          "answer": [
+            "uATCd6av"
+          ]
+        },
+        {
+          "idx": "ZTlMQ5d3",
+          "answer": [
+            "nm761iTE"
+          ]
+        },
+        {
+          "idx": "zgec2IQi",
+          "answer": [
+            "lbV6ljWY"
+          ]
+        },
+        {
+          "idx": "sdjwd81n",
+          "answer": [
+            "MITD3lIf"
+          ]
+        },
+        {
+          "idx": "fXkpR4rt",
+          "answer": [
+            "e2NDkOba"
+          ]
+        },
+        {
+          "idx": "7WYVoyWE",
+          "answer": [
+            "csLrXZqQ"
+          ]
+        },
+        {
+          "idx": "NjegKDaj",
+          "answer": [
+            "4bonHfoz"
+          ]
+        },
+        {
+          "idx": "U3nPYYV0",
+          "answer": [
+            "4zm0oV5M"
+          ]
+        }
+      ],
+      "hash": "7775dd13"
+    },
+    "61438": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_S2Fzur86",
+          "answer": "are observed"
+        },
+        {
+          "idx": "zty_fb_PRFQxC8c",
+          "answer": "are cleaned"
+        },
+        {
+          "idx": "zty_fb_wb7MIyRG",
+          "answer": "is prepared"
+        },
+        {
+          "idx": "zty_fb_eGYNFTNC",
+          "answer": "are decorated"
+        },
+        {
+          "idx": "zty_fb_9MWtkpaW",
+          "answer": "are given"
+        },
+        {
+          "idx": "zty_fb_sBLgsFsU",
+          "answer": "are displayed"
+        }
+      ],
+      "hash": "3d011a4d"
+    },
+    "61439": {
+      "type": "matching_onetoonedrag",
+      "answer": [
+        {
+          "idx": "xd6WzX9h",
+          "answer": [
+            "ftjq748C"
+          ]
+        },
+        {
+          "idx": "daLvuoCW",
+          "answer": [
+            "JCmEbCCl"
+          ]
+        },
+        {
+          "idx": "qWFnnlOJ",
+          "answer": [
+            "kzNjkNRJ"
+          ]
+        },
+        {
+          "idx": "zfHrxrJX",
+          "answer": [
+            "Cgf9MHIb"
+          ]
+        },
+        {
+          "idx": "zGl8bdJG",
+          "answer": [
+            "nZVBHgLu"
+          ]
+        }
+      ],
+      "hash": "1e5221b5"
+    },
+    "61442": {
+      "type": "fill_dialog",
+      "answer": [
+        {
+          "idx": "zty_fb_ehzjXoh5",
+          "answer": "special festivals"
+        },
+        {
+          "idx": "zty_fb_bZSI5jy3",
+          "answer": "festivals"
+        },
+        {
+          "idx": "zty_fb_XTcx7LyS",
+          "answer": "favorite"
+        },
+        {
+          "idx": "zty_fb_2StMDSwr",
+          "answer": "February"
+        },
+        {
+          "idx": "zty_fb_lpEenhq5",
+          "answer": "celebrate"
+        },
+        {
+          "idx": "zty_fb_bX1ZNxoR",
+          "answer": "throw special beans"
+        },
+        {
+          "idx": "zty_fb_KLWp3gMn",
+          "answer": "luck"
+        },
+        {
+          "idx": "zty_fb_qlpIlV9x",
+          "answer": "bad luck"
+        },
+        {
+          "idx": "zty_fb_uj5Td41j",
+          "answer": "good luck"
+        },
+        {
+          "idx": "zty_fb_BU363oFO",
+          "answer": "parties"
+        }
+      ],
+      "hash": "8826a097"
+    },
+    "61447": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_6yHGsw31",
+          "answer": "3"
+        },
+        {
+          "idx": "zty_fb_bLiMCAqm",
+          "answer": "1"
+        },
+        {
+          "idx": "zty_fb_AGMBYeku",
+          "answer": "2"
+        }
+      ],
+      "hash": "c42596f1"
+    },
+    "61451": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_y1UZHgct",
+          "answer": "Brazil"
+        },
+        {
+          "idx": "zty_fb_WRRVf74f",
+          "answer": "In February"
+        },
+        {
+          "idx": "zty_fb_t07SfPkF",
+          "answer": "bright costumes"
+        },
+        {
+          "idx": "zty_fb_4RF6YZMX",
+          "answer": "samba music"
+        },
+        {
+          "idx": "zty_fb_KziyHKfF",
+          "answer": "the drums"
+        },
+        {
+          "idx": "zty_fb_4HYGw9fD",
+          "answer": "Parades"
+        },
+        {
+          "idx": "zty_fb_fIZPrg1b",
+          "answer": "black beans with meat and vegetables"
+        },
+        {
+          "idx": "zty_fb_OG38iygn",
+          "answer": "Sweet treats"
+        }
+      ],
+      "hash": "b2afe065"
+    },
+    "61452": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_mfTw3cTQ",
+          "answer": "Spain"
+        },
+        {
+          "idx": "zty_fb_Ns5cCVwF",
+          "answer": "From July 6 to 14"
+        },
+        {
+          "idx": "zty_fb_QbXJXwvX",
+          "answer": "ahead of bulls"
+        },
+        {
+          "idx": "zty_fb_d7j8qyOP",
+          "answer": "in white with red scarves"
+        },
+        {
+          "idx": "zty_fb_eXE9wN4Z",
+          "answer": "music, parades, and parties"
+        },
+        {
+          "idx": "zty_fb_slWyX1Mx",
+          "answer": "Traditional food"
+        }
+      ],
+      "hash": "b81bc825"
+    },
+    "61453": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_hSqAIPlL",
+          "answer": "America"
+        },
+        {
+          "idx": "zty_fb_TVNetjFQ",
+          "answer": "On the fourth Thursday of November"
+        },
+        {
+          "idx": "zty_fb_43vpr8Mw",
+          "answer": "Gather"
+        },
+        {
+          "idx": "zty_fb_2a9g7yi8",
+          "answer": "thanks for the good things and people"
+        },
+        {
+          "idx": "zty_fb_Ff0r7xfS",
+          "answer": "roast turkey"
+        },
+        {
+          "idx": "zty_fb_l6A5PVlN",
+          "answer": "Pumpkin pie"
+        },
+        {
+          "idx": "zty_fb_uzngzGoH",
+          "answer": "sauce"
+        }
+      ],
+      "hash": "367e3336"
+    },
+    "61458": {
+      "type": "choice_single",
+      "answer": "JrJiUTU7",
+      "hash": "d40a829a"
+    },
+    "61459": {
+      "type": "choice_single",
+      "answer": "9496IO30",
+      "hash": "8a270697"
+    },
+    "61460": {
+      "type": "choice_single",
+      "answer": "B9s1YqSy",
+      "hash": "d3df7b34"
+    },
+    "61461": {
+      "type": "choice_single",
+      "answer": "Okx9jOSn",
+      "hash": "477836df"
+    },
+    "61462": {
+      "type": "choice_single",
+      "answer": "9PNEgxgj",
+      "hash": "d2b14cec"
+    },
+    "61463": {
+      "type": "choice_single",
+      "answer": "7S7JExmw",
+      "hash": "5eb145b5"
+    },
+    "61464": {
+      "type": "choice_single",
+      "answer": "gpA9oJNK",
+      "hash": "1ccfd776"
+    },
+    "61465": {
+      "type": "choice_single",
+      "answer": "OBdQX20k",
+      "hash": "be748755"
+    },
+    "61466": {
+      "type": "choice_single",
+      "answer": "LxFTaMRU",
+      "hash": "f196735e"
+    },
+    "61467": {
+      "type": "choice_single",
+      "answer": "BKa7J2z0",
+      "hash": "521cd49e"
+    },
+    "61469": {
+      "type": "choice_single",
+      "answer": "2kmK1Rwy",
+      "hash": "4f834d46"
+    },
+    "61470": {
+      "type": "choice_single",
+      "answer": "SiEwtD0w",
+      "hash": "fbec4593"
+    },
+    "61471": {
+      "type": "choice_single",
+      "answer": "m2fBLbhb",
+      "hash": "31fa5756"
+    },
+    "61472": {
+      "type": "choice_single",
+      "answer": "f7yKItBh",
+      "hash": "0052b8f1"
+    },
+    "61473": {
+      "type": "choice_single",
+      "answer": "2vousSVy",
+      "hash": "5eff1b96"
+    },
+    "61474": {
+      "type": "choice_single",
+      "answer": "c5N16qBY",
+      "hash": "0d6e4ebb"
+    },
+    "61475": {
+      "type": "choice_single",
+      "answer": "rnnHyXzZ",
+      "hash": "e808c1b8"
+    },
+    "61476": {
+      "type": "choice_single",
+      "answer": "vvYaKxUf",
+      "hash": "8e6ffb15"
+    },
+    "61477": {
+      "type": "choice_single",
+      "answer": "kQsPUNio",
+      "hash": "9b9036d5"
+    },
+    "61478": {
+      "type": "choice_single",
+      "answer": "50xX3c9I",
+      "hash": "f4aad9b0"
+    },
+    "61479": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_iW3usOqn",
+          "answer": "cease"
+        },
+        {
+          "idx": "zty_fb_83gNv8Ug",
+          "answer": "schoolwork"
+        }
+      ],
+      "hash": "970b3d57"
+    },
+    "61482": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_qV6vRYmy",
+          "answer": "Thanks for having us!"
+        },
+        {
+          "idx": "zty_fb_lqbrHrDO",
+          "answer": "Good luck!"
+        },
+        {
+          "idx": "zty_fb_LmoOWYhj",
+          "answer": "Congratulations!"
+        },
+        {
+          "idx": "zty_fb_JHNSDtdm",
+          "answer": "Happy Birthday!"
+        },
+        {
+          "idx": "zty_fb_4lhmHRXu",
+          "answer": "Well done!"
+        }
+      ],
+      "hash": "85a84eeb"
+    },
+    "61483": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_lbMRCAXY",
+          "answer": "mysterious"
+        },
+        {
+          "idx": "zty_fb_WUTt9JGi",
+          "answer": "aircraft"
+        },
+        {
+          "idx": "zty_fb_Bfbtwj1B",
+          "answer": "remarkable"
+        },
+        {
+          "idx": "zty_fb_Trmgh6yk",
+          "answer": "irregular"
+        }
+      ],
+      "hash": "b7616159"
+    },
+    "61486": {
+      "type": "choice_single",
+      "answer": "dM9k5NgU",
+      "hash": "b959b5ad"
+    },
+    "61487": {
+      "type": "choice_single",
+      "answer": "7WrrsDQO",
+      "hash": "6a420a2c"
+    },
+    "61488": {
+      "type": "choice_single",
+      "answer": "1042ZBCR",
+      "hash": "3917f1a7"
+    },
+    "61491": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_QeID4B5p",
+          "answer": "outstanding"
+        },
+        {
+          "idx": "zty_fb_1ZVDDZi9",
+          "answer": "alter"
+        },
+        {
+          "idx": "zty_fb_T23rnLvY",
+          "answer": "waken"
+        }
+      ],
+      "hash": "2532d38f"
+    },
+    "61493": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "tQwJ4Lww",
+          "answer": "YliT8oIN"
+        },
+        {
+          "idx": "wSwRTwsv",
+          "answer": "YliT8oIN"
+        },
+        {
+          "idx": "SdexpGTn",
+          "answer": "vTbF8I5p"
+        },
+        {
+          "idx": "4fh8iiI8",
+          "answer": "q5FIy8L6"
+        },
+        {
+          "idx": "OYOc6BY3",
+          "answer": "YliT8oIN"
+        },
+        {
+          "idx": "58Anp3AK",
+          "answer": "YliT8oIN"
+        },
+        {
+          "idx": "nE0Ya1Ol",
+          "answer": "vTbF8I5p"
+        }
+      ],
+      "hash": "80ccc0bc"
+    },
+    "61495": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_5umaqOTe",
+          "answer": "the kitchen table"
+        },
+        {
+          "idx": "zty_fb_NkgRR4AC",
+          "answer": "lights a candle"
+        },
+        {
+          "idx": "zty_fb_6TY57pv4",
+          "answer": "is decorated with"
+        },
+        {
+          "idx": "zty_fb_pE7HaWji",
+          "answer": "represents"
+        },
+        {
+          "idx": "zty_fb_ti3IU9bN",
+          "answer": "being together"
+        },
+        {
+          "idx": "zty_fb_tqHXBUFT",
+          "answer": "5 million African Americans celebrate"
+        },
+        {
+          "idx": "zty_fb_2nBJ7LYS",
+          "answer": "get together"
+        },
+        {
+          "idx": "zty_fb_IzlIOGEx",
+          "answer": "ancestors"
+        },
+        {
+          "idx": "zty_fb_FSPl0HJy",
+          "answer": "unusual"
+        },
+        {
+          "idx": "zty_fb_mTnYRx3u",
+          "answer": "African Americans"
+        },
+        {
+          "idx": "zty_fb_lFHRl6Li",
+          "answer": "culture and traditions"
+        },
+        {
+          "idx": "zty_fb_Nph02ZQ3",
+          "answer": "Africa"
+        },
+        {
+          "idx": "zty_fb_dLPbo7ta",
+          "answer": "create a new celebration"
+        },
+        {
+          "idx": "zty_fb_NMK9jCAR",
+          "answer": "African"
+        },
+        {
+          "idx": "zty_fb_sK7oEHTl",
+          "answer": "celebrations"
+        },
+        {
+          "idx": "zty_fb_mg3W307R",
+          "answer": "spread to"
+        },
+        {
+          "idx": "zty_fb_zM7jRPDX",
+          "answer": "symbol"
+        },
+        {
+          "idx": "zty_fb_cd9cq7jl",
+          "answer": "candleholder"
+        },
+        {
+          "idx": "zty_fb_vFlBWW1R",
+          "answer": "principles"
+        },
+        {
+          "idx": "zty_fb_kmTvYV36",
+          "answer": "lights one of the candles"
+        },
+        {
+          "idx": "zty_fb_gu4HiQUu",
+          "answer": "represents"
+        },
+        {
+          "idx": "zty_fb_4hlFWPfQ",
+          "answer": "helping each other"
+        },
+        {
+          "idx": "zty_fb_JI1LZlr7",
+          "answer": "sharing"
+        },
+        {
+          "idx": "zty_fb_TZWVZbXV",
+          "answer": "believing"
+        },
+        {
+          "idx": "zty_fb_v5kurEvm",
+          "answer": "pour drinks"
+        },
+        {
+          "idx": "zty_fb_FKrBzNQi",
+          "answer": "African food"
+        },
+        {
+          "idx": "zty_fb_cH7TcEsc",
+          "answer": "receive small presents"
+        },
+        {
+          "idx": "zty_fb_8ApMU0aK",
+          "answer": "greeting cards"
+        },
+        {
+          "idx": "zty_fb_Na70YAaM",
+          "answer": "candleholders"
+        },
+        {
+          "idx": "zty_fb_cUsGNOwL",
+          "answer": "as important as"
+        }
+      ],
+      "hash": "8d1f0ff0"
+    },
+    "61496": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_VlG7inuK",
+          "answer": "celebrating Kwanzaa"
+        },
+        {
+          "idx": "zty_fb_WG1bqQb7",
+          "answer": "Being together"
+        },
+        {
+          "idx": "zty_fb_5vKsdSID",
+          "answer": "7 days"
+        },
+        {
+          "idx": "zty_fb_bLfE60RF",
+          "answer": "wanted a holiday for African Americans to honor their culture and traditions"
+        },
+        {
+          "idx": "zty_fb_PXrNBMzy",
+          "answer": "a candleholder with 7 candles"
+        },
+        {
+          "idx": "zty_fb_0OtSdIoF",
+          "answer": "together"
+        },
+        {
+          "idx": "zty_fb_8zvuwuIB",
+          "answer": "yourself"
+        },
+        {
+          "idx": "zty_fb_v7VTEr3u",
+          "answer": "each other"
+        },
+        {
+          "idx": "zty_fb_ACncBKrP",
+          "answer": "sharing"
+        },
+        {
+          "idx": "zty_fb_ZX3yQ64h",
+          "answer": "a goal"
+        },
+        {
+          "idx": "zty_fb_3oKUsHkD",
+          "answer": "creating"
+        },
+        {
+          "idx": "zty_fb_qjhDhfjR",
+          "answer": "believing"
+        }
+      ],
+      "hash": "0834c453"
+    },
+    "61500": {
+      "type": "matching_imagedropdown",
+      "answer": [
+        {
+          "idx": "ep6Ctzvx",
+          "answer": "AxTUPGKB"
+        },
+        {
+          "idx": "LAXmzbVt",
+          "answer": "MA9u5pWQ"
+        },
+        {
+          "idx": "RVZ2iklR",
+          "answer": "xeCTe3KM"
+        },
+        {
+          "idx": "g89KjohI",
+          "answer": "fBU8Z2bN"
+        },
+        {
+          "idx": "JGIusTfA",
+          "answer": "51IYevNl"
+        },
+        {
+          "idx": "8jZySjt1",
+          "answer": "QrIquCr5"
+        }
+      ],
+      "hash": "e3f3c4c0"
+    },
+    "61502": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_E5TVn2bU",
+          "answer": "horseback riding"
+        },
+        {
+          "idx": "zty_fb_bZYNIjar",
+          "answer": "Naadam Festival"
+        },
+        {
+          "idx": "zty_fb_aZSk5flz",
+          "answer": "under 12"
+        },
+        {
+          "idx": "zty_fb_dy3RJmbA",
+          "answer": "blue sashes"
+        }
+      ],
+      "hash": "8bd48343"
+    },
+    "61503": {
+      "type": "judge_advanced",
+      "answer": [
+        {
+          "idx": "BPHhKpv7",
+          "answer": "nd7HoOhH"
+        },
+        {
+          "idx": "CVZ8BSFg",
+          "answer": "nd7HoOhH"
+        },
+        {
+          "idx": "Rxe26z59",
+          "answer": "7E6P3yDE"
+        },
+        {
+          "idx": "sm745sqL",
+          "answer": "nd7HoOhH"
+        },
+        {
+          "idx": "M4FFpg27",
+          "answer": "7E6P3yDE"
+        }
+      ],
+      "hash": "041c5ee5"
+    },
+    "61504": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_5PjocaYR",
+          "answer": "preparing for"
+        },
+        {
+          "idx": "zty_fb_As0IhkJA",
+          "answer": "is covered in"
+        },
+        {
+          "idx": "zty_fb_WtCe7b8R",
+          "answer": "the spirits of nature"
+        },
+        {
+          "idx": "zty_fb_4rWbV4UB",
+          "answer": "ceremonies"
+        },
+        {
+          "idx": "zty_fb_DTVKAodt",
+          "answer": "accidents"
+        },
+        {
+          "idx": "zty_fb_kQjWrXZP",
+          "answer": "good luck"
+        },
+        {
+          "idx": "zty_fb_YOf3HuNh",
+          "answer": "walk around"
+        },
+        {
+          "idx": "zty_fb_G4hOJSTC",
+          "answer": "participate in"
+        },
+        {
+          "idx": "zty_fb_0UO4Zxa5",
+          "answer": "walk the horses"
+        },
+        {
+          "idx": "zty_fb_Finv5ACD",
+          "answer": "the starting point"
+        },
+        {
+          "idx": "zty_fb_0JNmwvJq",
+          "answer": "the finish line"
+        },
+        {
+          "idx": "zty_fb_wiqz93Ax",
+          "answer": "miles away"
+        }
+      ],
+      "hash": "ec8e264b"
+    },
+    "61507": {
+      "type": "choice_single",
+      "answer": "mjdANWHb",
+      "hash": "d8b506dd"
+    },
+    "61508": {
+      "type": "choice_single",
+      "answer": "xQwsDGwM",
+      "hash": "3410f9f7"
+    },
+    "61509": {
+      "type": "choice_single",
+      "answer": "62HjJ1VE",
+      "hash": "c93a80a7"
+    },
+    "61510": {
+      "type": "choice_single",
+      "answer": "KvUyKREH",
+      "hash": "7d7e5426"
+    },
+    "61511": {
+      "type": "choice_single",
+      "answer": "0MJHPGA3",
+      "hash": "6ccd1efb"
+    },
+    "61513": {
+      "type": "choice_single",
+      "answer": "Z2Wenjwp",
+      "hash": "1738db80"
+    },
+    "61514": {
+      "type": "choice_single",
+      "answer": "F7fNwHzO",
+      "hash": "de407529"
+    },
+    "61515": {
+      "type": "choice_single",
+      "answer": "00A5ctWI",
+      "hash": "27850052"
+    },
+    "61516": {
+      "type": "choice_single",
+      "answer": "RNhlE29P",
+      "hash": "b3ad20b5"
+    },
+    "61517": {
+      "type": "choice_single",
+      "answer": "REwjqzoL",
+      "hash": "bfe75b53"
+    },
+    "61521": {
+      "type": "choice_single",
+      "answer": "snChyV5E",
+      "hash": "37d6d336"
+    },
+    "61522": {
+      "type": "choice_single",
+      "answer": "L3BMTM48",
+      "hash": "00e67aad"
+    },
+    "61523": {
+      "type": "choice_single",
+      "answer": "yVwE6rrt",
+      "hash": "1a298fe9"
+    },
+    "61524": {
+      "type": "choice_single",
+      "answer": "Zj1Z2PJD",
+      "hash": "b6f2f3ea"
+    },
+    "61525": {
+      "type": "choice_single",
+      "answer": "adYl7RaY",
+      "hash": "7c40ff97"
+    },
+    "61526": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_GEqMsy82",
+          "answer": "products"
+        },
+        {
+          "idx": "zty_fb_wj08b1n2",
+          "answer": "anniversary celebration"
+        },
+        {
+          "idx": "zty_fb_R5VZkp33",
+          "answer": "eye-catching"
+        },
+        {
+          "idx": "zty_fb_u1omMroa",
+          "answer": "decorate"
+        },
+        {
+          "idx": "zty_fb_24cYhIxV",
+          "answer": "highlight"
+        },
+        {
+          "idx": "zty_fb_jJVsgOdK",
+          "answer": "distribute invitations"
+        },
+        {
+          "idx": "zty_fb_wP3OXTT2",
+          "answer": "post teasers"
+        },
+        {
+          "idx": "zty_fb_CoAWwZXy",
+          "answer": "tea ceremony"
+        },
+        {
+          "idx": "zty_fb_AnIfK8DE",
+          "answer": "posters and invitations"
+        },
+        {
+          "idx": "zty_fb_oiTXXVMb",
+          "answer": "interactive activities"
+        },
+        {
+          "idx": "zty_fb_6zt0I3L4",
+          "answer": "engagement"
+        },
+        {
+          "idx": "zty_fb_NxmaYVLu",
+          "answer": "short videos"
+        },
+        {
+          "idx": "zty_fb_sYyKSbh2",
+          "answer": "social media platforms"
+        },
+        {
+          "idx": "zty_fb_A4ShBKzO",
+          "answer": "draft the schedule"
+        },
+        {
+          "idx": "zty_fb_VDgxdu2e",
+          "answer": "lasting impression"
+        }
+      ],
+      "hash": "0921dc90"
+    },
+    "61528": {
+      "type": "choice_single",
+      "answer": "9zxXDK3x",
+      "hash": "a9831376"
+    },
+    "61529": {
+      "type": "choice_single",
+      "answer": "4Oo5IgoF",
+      "hash": "ee1f119e"
+    },
+    "61530": {
+      "type": "choice_single",
+      "answer": "CPkYmz4Y",
+      "hash": "806acd77"
+    },
+    "61531": {
+      "type": "choice_single",
+      "answer": "62feUrp0",
+      "hash": "f77b8268"
+    },
+    "61532": {
+      "type": "essay_translate",
+      "answer": {
+        "answer": "我们还会设计宣传海报和邀请函，强调这些互动活动，以吸引更多的参与者。\n为了提高参与度，我们会制作短视频，内容包括客户故事和活动简要预告。",
+        "annex": []
+      },
+      "hash": "46916a8d"
+    },
+    "66687": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_okqQtpx0",
+          "answer": "Japanese"
+        },
+        {
+          "idx": "zty_fb_tEiyX4hF",
+          "answer": "engineer"
+        }
+      ],
+      "hash": "2762d004"
+    },
+    "66688": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_j0zRBVTe",
+          "answer": "Peruvian"
+        },
+        {
+          "idx": "zty_fb_KbPJ72TK",
+          "answer": "Peru"
+        },
+        {
+          "idx": "zty_fb_6kGxnPzJ",
+          "answer": "doctor"
+        }
+      ],
+      "hash": "7558b253"
+    },
+    "66689": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_lrI5aROC",
+          "answer": "Canadian"
+        },
+        {
+          "idx": "zty_fb_hRLWv6ap",
+          "answer": "Canada"
+        }
+      ],
+      "hash": "dcd95f71"
+    },
+    "66690": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_4voltluh",
+          "answer": "Brazilian"
+        },
+        {
+          "idx": "zty_fb_zoy1l2bm",
+          "answer": "Brazil"
+        }
+      ],
+      "hash": "60fa24a9"
+    },
+    "95097": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_GjjYeWeD",
+          "answer": "dairy products"
+        },
+        {
+          "idx": "zty_fb_JmtnVTCt",
+          "answer": "protein"
+        },
+        {
+          "idx": "zty_fb_n3IbVNDR",
+          "answer": "meat"
+        },
+        {
+          "idx": "zty_fb_J5UMc0MI",
+          "answer": "vegetables"
+        },
+        {
+          "idx": "zty_fb_gNrlKjYe",
+          "answer": "fruit"
+        },
+        {
+          "idx": "zty_fb_jt6yMg4c",
+          "answer": "drinks"
+        }
+      ],
+      "hash": "8dcb2527"
+    },
+    "100548": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_f3RACojp",
+          "answer": "never"
+        },
+        {
+          "idx": "zty_fb_nEUQMqKf",
+          "answer": "sometimes"
+        },
+        {
+          "idx": "zty_fb_6DalOSBN",
+          "answer": "often"
+        },
+        {
+          "idx": "zty_fb_VRSUEJoU",
+          "answer": "usually"
+        },
+        {
+          "idx": "zty_fb_5OujP2U8",
+          "answer": "always"
+        }
+      ],
+      "hash": "1463fa97"
+    },
+    "102250": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_SMeVXqOD",
+          "answer": "volleyball"
+        },
+        {
+          "idx": "zty_fb_mYkMnJbu",
+          "answer": "ice hockey"
+        },
+        {
+          "idx": "zty_fb_NWw6cZMl",
+          "answer": "baseball"
+        },
+        {
+          "idx": "zty_fb_MUBlC6X1",
+          "answer": "football"
+        },
+        {
+          "idx": "zty_fb_x9mGfA7z",
+          "answer": "diving"
+        },
+        {
+          "idx": "zty_fb_ApAJa31K",
+          "answer": "gymnastics"
+        },
+        {
+          "idx": "zty_fb_fWFgS1qO",
+          "answer": "golf"
+        },
+        {
+          "idx": "zty_fb_KMEEDycL",
+          "answer": "skateboarding"
+        }
+      ],
+      "hash": "de0c8005"
+    },
+    "102887": {
+      "type": "fill_word_selection",
+      "answer": [
+        {
+          "idx": "zty_fb_TfBn1ePK",
+          "answer": "grow"
+        },
+        {
+          "idx": "zty_fb_hGDERjqj",
+          "answer": "garden"
+        },
+        {
+          "idx": "zty_fb_hpVwFqkY",
+          "answer": "food desert"
+        },
+        {
+          "idx": "zty_fb_mZBDlLXR",
+          "answer": "plant"
+        },
+        {
+          "idx": "zty_fb_njeXsR81",
+          "answer": "vacant lot"
+        },
+        {
+          "idx": "zty_fb_dLSt598A",
+          "answer": "volunteer"
+        },
+        {
+          "idx": "zty_fb_juEj1Ozz",
+          "answer": "gardener"
+        }
+      ],
+      "hash": "56f3693a"
+    },
+    "102999": {
+      "type": "choice_single",
+      "answer": "IgltYabM",
+      "hash": "dd58c3e0"
+    },
+    "103000": {
+      "type": "choice_single",
+      "answer": "kL8GX3uj",
+      "hash": "f381257b"
+    },
+    "103001": {
+      "type": "choice_single",
+      "answer": "jGyrsMVE",
+      "hash": "a29d7667"
+    },
+    "103002": {
+      "type": "choice_single",
+      "answer": "kMT7WoMs",
+      "hash": "8e00cd2e"
+    },
+    "103003": {
+      "type": "choice_single",
+      "answer": "i0wgTiQ6",
+      "hash": "6a053c41"
+    },
+    "103004": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_hDw8yPzW",
+          "answer": "customer"
+        },
+        {
+          "idx": "zty_fb_JlkdxVgE",
+          "answer": "customer"
+        },
+        {
+          "idx": "zty_fb_m0ysbZf4",
+          "answer": "customer"
+        },
+        {
+          "idx": "zty_fb_zmMk8yM4",
+          "answer": "waiter"
+        }
+      ],
+      "hash": "62ce6041"
+    }
+  }
+}
