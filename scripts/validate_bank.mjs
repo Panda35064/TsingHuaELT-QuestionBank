@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /**
- * 静态校验 banks/*.json 与 index.json 的完整性、结构合法性、脏数据与隐私红线
+ * 静态校验 banks/*.json 与 index.json 的完整性、结构合法性、版本标签、脏数据与隐私红线
  * 用法：
  *   node scripts/validate_bank.mjs            # 严格校验（CI 使用，发现错误返回退出码 1）
- *   node scripts/validate_bank.mjs --clean    # 自动剔除随机词/开放题等脏条目并重建 index.json
+ *   node scripts/validate_bank.mjs --clean    # 自动剔除随机词/开放题等脏条目、净化多余字段并重建 index.json
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -53,6 +53,23 @@ const PRIVACY_PATTERNS = [
     /wss?:\/\/cloud\.chivox\.com/i,
     /https?:\/\/[^\s"']+\.(mp3|mp4|wav|m4a)/i
 ];
+
+// 去除回显数据中自带的多余 answerStatus 字段，保持纯净可提交格式
+export function sanitizeStoredAnswer(type, ans) {
+    if (!Array.isArray(ans)) return ans;
+    if (type === 'correction_error') {
+        return ans.map((item) => ({
+            idx: item.idx,
+            val: (item.val || []).map((v) => ({ error: v.error, right: v.right }))
+        }));
+    }
+    if (type === 'choice_multiple') return ans;
+    return ans.map((item) => {
+        if (!item || typeof item !== 'object') return item;
+        const clean = { idx: item.idx, answer: item.answer };
+        return clean;
+    });
+}
 
 export function validateQuestionEntry(qid, entry) {
     const errors = [];
@@ -125,7 +142,6 @@ export function validateQuestionEntry(qid, entry) {
                     texts.push(a);
                 }
             }
-            // 随机词污染检测：所有空位均命中脚本随机词表（且为单空或全空全命中）
             if (texts.length > 0 && texts.every((t) => RANDOM_VOCABULARY.has(t))) {
                 errors.push(`题目 ${qid} 疑似开放题混入脚本随机词: [${texts.join(', ')}]`);
                 return { errors, warnings, isDirty: true };
@@ -192,7 +208,6 @@ function main() {
         const fileErrors = [];
         const fileWarnings = [];
 
-        // 隐私/媒体链接红线扫描
         for (const re of PRIVACY_PATTERNS) {
             if (re.test(rawText)) {
                 fileErrors.push(`命中隐私或媒体链接红线正则: ${re}`);
@@ -213,6 +228,12 @@ function main() {
         if (String(data.bookId || '') !== expectedBookId) {
             fileErrors.push(`文件名 (${expectedBookId}) 与内部 bookId (${data.bookId}) 不一致`);
         }
+        const bankVersion = String(data.bankVersion || '').trim();
+        if (!/^v\d+\.\d+\.\d+$/.test(bankVersion)) {
+            if (!CLEAN_MODE) {
+                fileErrors.push(`bankVersion 缺失或格式非法（期望如 v1.0.0），实际为: ${bankVersion || '(空)'}`);
+            }
+        }
         if (!data.questions || typeof data.questions !== 'object' || Array.isArray(data.questions)) {
             fileErrors.push('questions 必须为非空对象');
             totalErrors += fileErrors.length;
@@ -227,6 +248,7 @@ function main() {
         const cleanedQuestions = {};
         let removedDirty = 0;
         let verifiedCount = 0;
+        let subCount = 0;
 
         for (const [qid, entry] of entries) {
             const { errors, warnings, isDirty } = validateQuestionEntry(qid, entry);
@@ -237,30 +259,40 @@ function main() {
                 continue;
             }
             fileErrors.push(...errors);
-            cleanedQuestions[qid] = entry;
-            if (entry.verified) verifiedCount += 1;
+            const sanitizedEntry = CLEAN_MODE
+                ? { ...entry, answer: sanitizeStoredAnswer(entry.type, entry.answer) }
+                : entry;
+            cleanedQuestions[qid] = sanitizedEntry;
+            if (sanitizedEntry.verified) verifiedCount += 1;
+            if (sanitizedEntry.sub) subCount += 1;
         }
 
-        if (CLEAN_MODE && (removedDirty > 0 || Number(data.questionCount) !== Object.keys(cleanedQuestions).length)) {
+        if (CLEAN_MODE) {
             const sorted = Object.fromEntries(
                 Object.entries(cleanedQuestions).sort((a, b) => Number(a[0]) - Number(b[0]))
             );
             const nextData = {
-                ...data,
+                schemaVersion: 1,
+                bookId: expectedBookId,
+                bookTitle: data.bookTitle || '',
+                questionBankId: Number(data.questionBankId) || 0,
+                bankVersion: /^v\d+\.\d+\.\d+$/.test(bankVersion) ? bankVersion : 'v1.0.0',
                 updatedAt: today,
                 questionCount: Object.keys(sorted).length,
                 questions: sorted
             };
             fs.writeFileSync(fullPath, JSON.stringify(nextData, null, 2) + '\n', 'utf8');
-            console.log(`✨ 已重写洁净题库 banks/${file}（移除脏数据 ${removedDirty} 题，保留 ${nextData.questionCount} 题）`);
             data = nextData;
         }
 
         const finalCount = Object.keys(data.questions).length;
+        const finalVer = data.bankVersion || 'v1.0.0';
         actualBooks[expectedBookId] = {
             bookTitle: data.bookTitle || '',
             questionBankId: Number(data.questionBankId) || 0,
+            bankVersion: finalVer,
             questionCount: finalCount,
+            verifiedCount,
             updatedAt: data.updatedAt || today
         };
 
@@ -268,7 +300,7 @@ function main() {
         totalWarnings += fileWarnings.length;
 
         const badge = fileErrors.length === 0 ? '✅' : '❌';
-        const line = `${badge} \`banks/${file}\` — **${data.bookTitle || expectedBookId}**：${finalCount} 题（实证 ${verifiedCount} · 告警 ${fileWarnings.length} · 错误 ${fileErrors.length}）`;
+        const line = `${badge} \`banks/${file}\` (${finalVer}) — **${data.bookTitle || expectedBookId}**：${finalCount} 题（实证满分 ${verifiedCount} · 主观参考 ${subCount} · 告警 ${fileWarnings.length} · 错误 ${fileErrors.length}）`;
         console.log(line);
         summaryLines.push(`- ${line}`);
         for (const e of fileErrors) {
@@ -280,7 +312,6 @@ function main() {
         }
     }
 
-    // 校验或重建 index.json
     if (CLEAN_MODE) {
         fs.writeFileSync(
             INDEX_PATH,
@@ -298,11 +329,17 @@ function main() {
                 const idxBooks = idx.books || {};
                 for (const [id, meta] of Object.entries(actualBooks)) {
                     if (!idxBooks[id]) {
-                        console.error(`❌ index.json 缺少教程 ${id}，请运行 node scripts/merge_bank.mjs 或 --clean 同步`);
+                        console.error(`❌ index.json 缺少教程 ${id}`);
                         totalErrors += 1;
-                    } else if (Number(idxBooks[id].questionCount) !== meta.questionCount) {
-                        console.error(`❌ index.json 中教程 ${id} 题数 (${idxBooks[id].questionCount}) 与 banks/${id}.json (${meta.questionCount}) 不一致`);
-                        totalErrors += 1;
+                    } else {
+                        if (Number(idxBooks[id].questionCount) !== meta.questionCount) {
+                            console.error(`❌ index.json 中教程 ${id} 题数 (${idxBooks[id].questionCount}) 与 banks/${id}.json (${meta.questionCount}) 不一致`);
+                            totalErrors += 1;
+                        }
+                        if (String(idxBooks[id].bankVersion || '') !== meta.bankVersion) {
+                            console.error(`❌ index.json 中教程 ${id} 版本 (${idxBooks[id].bankVersion}) 与 banks/${id}.json (${meta.bankVersion}) 不一致`);
+                            totalErrors += 1;
+                        }
                     }
                 }
                 for (const id of Object.keys(idxBooks)) {

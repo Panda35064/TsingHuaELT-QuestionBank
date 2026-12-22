@@ -37,13 +37,15 @@ node scripts/merge_bank.mjs path/to/2100147033769832449.json
   "bookId": "2100147033769832449",
   "bookTitle": "新时代高职英语视听说智慧教程1",
   "questionBankId": 123,
+  "bankVersion": "v1.0.0",
   "updatedAt": "2026-12-22",
-  "questionCount": 420,
+  "questionCount": 505,
   "questions": {
     "60574": {
       "type": "choice_single",
-      "answer": "lKTq3bbJ",
-      "hash": "a1b2c3d4"
+      "answer": "MAfYhjYC",
+      "hash": "396a5a4f",
+      "verified": true
     }
   }
 }
