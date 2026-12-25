@@ -3,9 +3,9 @@
   "bookId": "2100147033769832449",
   "bookTitle": "新时代高职英语视听说智慧教程1",
   "questionBankId": 123,
-  "bankVersion": "v1.0.0",
-  "updatedAt": "2026-12-22",
-  "questionCount": 505,
+  "bankVersion": "v1.0.1",
+  "updatedAt": "2026-12-25",
+  "questionCount": 516,
   "questions": {
     "60574": {
       "type": "choice_single",
@@ -1240,6 +1240,25 @@
       "hash": "03b22976",
       "verified": true
     },
+    "60769": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_f3JhwdE5",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_qDjqnMDI",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_ehPFhtUR",
+          "answer": "Answers will vary."
+        }
+      ],
+      "hash": "ebf307ee",
+      "sub": true
+    },
     "60772": {
       "type": "fill_base",
       "answer": [
@@ -1532,6 +1551,29 @@
       ],
       "hash": "9b9c90df",
       "verified": true
+    },
+    "60796": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_Wlyb9yTm",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_HMLjBnYI",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_5bNZK4PG",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_61THGIwe",
+          "answer": "Answers will vary."
+        }
+      ],
+      "hash": "de1cd558",
+      "sub": true
     },
     "60798": {
       "type": "matching_imagedropdown",
@@ -3252,6 +3294,45 @@
       "hash": "d7900199",
       "verified": true
     },
+    "61019": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_Cf8givd6",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_T25fkdvY",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_pIBcDXRH",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_noEIJWdS",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_aGdbMh8S",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_7T6D7Zp8",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_RGNVi4uS",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_QMdQoRzx",
+          "answer": "Answers will vary."
+        }
+      ],
+      "hash": "f1714718",
+      "sub": true
+    },
     "61022": {
       "type": "judge_advanced",
       "answer": [
@@ -3301,6 +3382,17 @@
       ],
       "hash": "4070c0df",
       "verified": true
+    },
+    "61024": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_74xj0HgQ",
+          "answer": "Answers will vary. Sample answers: Cotton is lighter than wool, but silk is the lightest material."
+        }
+      ],
+      "hash": "ecee72f3",
+      "sub": true
     },
     "61026": {
       "type": "choice_single",
@@ -3598,6 +3690,33 @@
       ],
       "hash": "ff99c536",
       "verified": true
+    },
+    "61053": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_cOFBwoX5",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_8kJJlvsg",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_wjbLCaIJ",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_NYMZuMXG",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_8EORZPvh",
+          "answer": "Answers will vary."
+        }
+      ],
+      "hash": "2c6b6ea8",
+      "sub": true
     },
     "61055": {
       "type": "matching_onetoonedrag",
@@ -3947,6 +4066,37 @@
       "type": "choice_single",
       "answer": "Adhwxg5d",
       "hash": "b2f78478",
+      "verified": true
+    },
+    "61111": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_qovsNBK1",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_eQDED7A2",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_diJxlsbq",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_jgGYPohm",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_tI86lY7Q",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_0tyGzmPV",
+          "answer": "Answers will vary."
+        }
+      ],
+      "hash": "222bf036",
       "verified": true
     },
     "61112": {
@@ -4340,6 +4490,25 @@
       ],
       "hash": "bb830c42",
       "verified": true
+    },
+    "61148": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_J6FgBcKP",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_Dx1anBDs",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_yYFYIM7i",
+          "answer": "Answers will vary."
+        }
+      ],
+      "hash": "1db90409",
+      "sub": true
     },
     "61154": {
       "type": "matching_imagedropdown",
@@ -6187,6 +6356,17 @@
       "hash": "e02305b5",
       "verified": true
     },
+    "61367": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_HRECo0RY",
+          "answer": "Answers will vary."
+        }
+      ],
+      "hash": "e144fa55",
+      "verified": true
+    },
     "61369": {
       "type": "choice_single",
       "answer": "uHqGcMfx",
@@ -7316,6 +7496,21 @@
       "hash": "f4aad9b0",
       "verified": true
     },
+    "61479": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_iW3usOqn",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_83gNv8Ug",
+          "answer": "Answers will vary."
+        }
+      ],
+      "hash": "970b3d57",
+      "sub": true
+    },
     "61482": {
       "type": "fill_base",
       "answer": [
@@ -7343,6 +7538,29 @@
       "hash": "85a84eeb",
       "sub": true
     },
+    "61483": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_lbMRCAXY",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_WUTt9JGi",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_Bfbtwj1B",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_Trmgh6yk",
+          "answer": "Answers will vary."
+        }
+      ],
+      "hash": "b7616159",
+      "sub": true
+    },
     "61486": {
       "type": "choice_single",
       "answer": "dM9k5NgU",
@@ -7360,6 +7578,25 @@
       "answer": "1042ZBCR",
       "hash": "3917f1a7",
       "verified": true
+    },
+    "61491": {
+      "type": "fill_base",
+      "answer": [
+        {
+          "idx": "zty_fb_QeID4B5p",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_1ZVDDZi9",
+          "answer": "Answers will vary."
+        },
+        {
+          "idx": "zty_fb_T23rnLvY",
+          "answer": "Answers will vary."
+        }
+      ],
+      "hash": "2532d38f",
+      "sub": true
     },
     "61493": {
       "type": "judge_advanced",

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-25",
   "books": {
     "2100147033769832449": {
       "bookTitle": "新时代高职英语视听说智慧教程1",
       "questionBankId": 123,
-      "bankVersion": "v1.0.0",
-      "questionCount": 505,
-      "verifiedCount": 481,
-      "updatedAt": "2026-12-22"
+      "bankVersion": "v1.0.1",
+      "questionCount": 516,
+      "verifiedCount": 483,
+      "updatedAt": "2026-12-25"
     }
   }
 }
