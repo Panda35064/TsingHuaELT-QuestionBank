@@ -94,7 +94,8 @@ export function validateQuestionEntry(qid, entry) {
     }
 
     const rawStr = typeof ans === 'string' ? ans : JSON.stringify(ans);
-    if (/answers?\s+will\s+vary/i.test(rawStr)) {
+    const isEssayType = entry.type === 'essay_writing' || entry.type === 'essay_translate' || entry.type === 'essay_questions_answers';
+    if (isEssayType && /answers?\s+will\s+vary/i.test(rawStr)) {
         errors.push(`题目 ${qid} 包含开放题占位文案 (Answers will vary)`);
         return { errors, warnings, isDirty: true };
     }
